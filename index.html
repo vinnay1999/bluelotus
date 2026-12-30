@@ -2,17 +2,17 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blue Lotus</title>
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.9/standalone/umd/vis-network.min.js"></script>
 <style>
 :root{color-scheme:light dark;--bg:#f3f6fc;--card:#fff;--ink:#142147;--soft:#56628a;--line:#d5ddf0;--blue:#2f4fc4;--pond:#17245c;--pollen:#f2bd3d}
 @media(prefers-color-scheme:dark){:root{--bg:#0c1330;--card:#141e45;--ink:#e8edff;--soft:#a6b1d8;--line:#2b376a;--blue:#91a8ff;--pond:#1c2a6b}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Plus Jakarta Sans',system-ui,sans-serif}
 .wrap{max-width:820px;margin:auto;padding:0 18px}
 header{background:var(--pond);color:#fff;padding:24px 0 34px}
 .name{display:flex;align-items:center;gap:12px}
-h1,h2,h3{font-family:'Young Serif',Georgia,serif;font-weight:400;line-height:1.3}
+h1,h2,h3{font-weight:700;letter-spacing:-.01em;line-height:1.3}
 h1{margin:0;font-size:2rem}
 h2{margin:36px 0 12px;font-size:1.4rem}
 h3{margin:0 0 4px;font-size:1.08rem}
@@ -32,35 +32,77 @@ article a:hover{text-decoration:underline}
 article p{margin:0 0 6px}
 small{color:var(--soft)}
 footer{color:var(--soft);padding:28px 0}
+#brief,article p{text-align:justify;hyphens:auto}
+header{position:relative;overflow:hidden;background:linear-gradient(120deg,#17245c,#2a3f9e,#1b2a70,#17245c);background-size:300% 300%;animation:flow 16s ease infinite}
+header .wrap{position:relative}
+.petal{position:absolute;top:-24px;width:12px;height:18px;border-radius:100% 0;background:#a9bbff;opacity:.35;animation:fall linear infinite;pointer-events:none}
+.name svg{animation:bloom 1.4s ease-out,sway 5s ease-in-out 1.4s infinite;transform-origin:50% 90%}
+#brief{animation:rise .9s ease-out}
+button{transition:transform .2s}
+button:hover{transform:translateY(-2px)}
+#play.on{animation:pulse 1.2s infinite}
+article{transition:transform .25s}
+article:hover{transform:translateX(6px)}
+article.in{animation:rise .5s ease-out}
+@keyframes flow{50%{background-position:100% 50%}}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(320deg)}}
+@keyframes bloom{from{transform:scale(0) rotate(-90deg)}}
+@keyframes sway{50%{transform:rotate(7deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(242,189,61,0);transform:scale(1.04)}0%{box-shadow:0 0 0 0 rgba(242,189,61,.7)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal{display:none}}
+#legend{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px;font-size:14px}
+#legend span{border-left:14px solid;padding-left:6px}
+#fit{margin-top:8px}
 </style></head><body>
 <header><div class="wrap">
 <div class="name"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><g fill="#8fa6ff"><path d="M24 6c7 9 7 21 0 30-7-9-7-21 0-30z"/><path d="M5 17c11 1 17 8 19 19-11 0-18-7-19-19z" opacity=".75"/><path d="M43 17c-11 1-17 8-19 19 11 0 18-7 19-19z" opacity=".75"/></g><circle cx="24" cy="39" r="4" fill="#f2bd3d"/></svg><h1>Blue Lotus</h1></div>
 <p id="updated">Loading</p>
-<p id="brief"></p>
 <button id="play">Read me the essence</button> <button id="stop">Stop</button>
+<p id="brief"></p>
 </div></header>
 <main class="wrap">
 <h2>Themes</h2><div id="chips"></div>
 <input id="search" type="search" placeholder="Search a company, place or word" aria-label="Search news">
-<h2>Connections</h2><div id="map"></div>
-<small>Yellow circles are organisations or places shared by two or more stories.</small>
+<h2>Connections</h2><div id="legend"></div>
+<div id="map"></div>
+<button id="fit">Show whole map</button>
+<p><small>Each bubble is an organisation or place, coloured by its main theme. Bigger means more stories. A line means they appear in the same story.</small></p>
+<div id="picked" aria-live="polite"></div>
 <h2 id="count">News</h2><div id="list"></div>
 <footer>Summaries are written by AI. Check the linked article before relying on any figure.</footer>
 </main>
 <script>
 const $ = id => document.getElementById(id);
 function el(tag, text) { const e = document.createElement(tag); e.textContent = text || ''; return e; }
+for (let n = 0; n < 14; n++) {
+  const s = el('span'); s.className = 'petal';
+  s.style.left = Math.random() * 100 + '%';
+  s.style.animationDuration = 9 + Math.random() * 10 + 's';
+  s.style.animationDelay = -Math.random() * 15 + 's';
+  document.querySelector('header').append(s);
+}
+const seen = new IntersectionObserver(list => list.forEach(x => {
+  if (x.isIntersecting) { x.target.classList.add('in'); seen.unobserve(x.target); }
+}));
 fetch('data.json', {cache: 'no-store'}).then(r => r.json()).then(data => {
-  let theme = 'All';
+  let theme = 'All', net;
+  const COLORS = {'Energy':'#35b88a','Coal and minerals':'#b58a5c','Defence':'#e0665a','Infrastructure':'#f2bd3d','Finance':'#5b7cf0','Digital':'#a978e0','Safety':'#f08a3c'};
+  Object.entries(COLORS).forEach(([name, colour]) => {
+    const key = el('span', name); key.style.borderColor = colour; $('legend').append(key);
+  });
   $('updated').textContent = 'Updated ' + (data.updated || 'not yet');
   $('brief').textContent = data.brief;
   $('play').onclick = () => {
     speechSynthesis.cancel();
+    $('play').classList.add('on');
+    let last;
     data.brief.split(/(?<=\.)\s+/).forEach(s => {
-      const u = new SpeechSynthesisUtterance(s); u.lang = 'en-IN'; speechSynthesis.speak(u);
+      const u = new SpeechSynthesisUtterance(s); u.lang = 'en-IN'; speechSynthesis.speak(u); last = u;
     });
+    if (last) last.onend = () => $('play').classList.remove('on');
   };
-  $('stop').onclick = () => speechSynthesis.cancel();
+  $('stop').onclick = () => { speechSynthesis.cancel(); $('play').classList.remove('on'); };
   const totals = {};
   data.items.forEach(i => totals[i.theme] = (totals[i.theme] || 0) + 1);
   const all = data.items.filter(i => i.theme !== 'Routine').length;
@@ -80,27 +122,63 @@ fetch('data.json', {cache: 'no-store'}).then(r => r.json()).then(data => {
       (theme === 'All' ? i.theme !== 'Routine' : i.theme === theme) &&
       [i.title, i.summary, ...(i.entities || [])].join(' ').toLowerCase().includes(q));
     $('count').textContent = 'News (' + items.length + ')';
-    const recent = items.slice(0, 60), count = {}, nodes = [], edges = [], used = new Set();
-    recent.forEach(i => new Set(i.entities || []).forEach(n => count[n] = (count[n] || 0) + 1));
-    recent.forEach((i, k) => {
-      const shared = [...new Set(i.entities || [])].filter(n => count[n] > 1);
-      if (!shared.length) return;
-      nodes.push({id: k, label: i.title.slice(0, 32), shape: 'box', color: '#dbe3ff'});
-      shared.forEach(n => {
-        if (!used.has(n)) { used.add(n); nodes.push({id: 'e:' + n, label: n, shape: 'dot', color: '#f2bd3d'}); }
-        edges.push({from: k, to: 'e:' + n, color: '#9aa8d6'});
-      });
-    });
-    if (nodes.length) new vis.Network($('map'), {nodes, edges}, {});
-    else $('map').replaceChildren(el('p', ' No shared links in this selection yet.'));
-    $('map').style.color = '#142147';
+    drawMap(items);
     $('list').replaceChildren(...items.map(i => {
       const a = document.createElement('article'), h = el('h3'), link = el('a', i.title);
       link.href = i.url; link.target = '_blank'; link.rel = 'noopener';
       h.append(link);
       a.append(h, el('p', i.summary), el('small', i.theme + ', ' + i.stage + ', added ' + i.added));
+      seen.observe(a);
       return a;
     }));
+  }
+  function drawMap(items) {
+    const stats = {}, links = {};
+    items.forEach(i => {
+      const names = [...new Set(i.entities || [])];
+      names.forEach(n => (stats[n] = stats[n] || []).push(i));
+      names.forEach((x, k) => names.slice(k + 1).forEach(y => {
+        const key = JSON.stringify([x, y].sort());
+        (links[key] = links[key] || []).push(i);
+      }));
+    });
+    const top = Object.keys(stats).sort((x, y) => stats[y].length - stats[x].length).slice(0, 35);
+    const mode = list => {
+      const c = {}; list.forEach(i => c[i.theme] = (c[i.theme] || 0) + 1);
+      return Object.keys(c).sort((x, y) => c[y] - c[x])[0];
+    };
+    const nodes = new vis.DataSet(top.map(n => ({id: n, label: n, value: stats[n].length,
+      color: COLORS[mode(stats[n])] || '#9aa8d6', title: stats[n].length + ' stories'})));
+    const edges = new vis.DataSet(Object.entries(links)
+      .map(([key, list]) => { const [from, to] = JSON.parse(key); return {id: key, from, to, value: list.length}; })
+      .filter(e => top.includes(e.from) && top.includes(e.to)));
+    if (net) net.destroy();
+    net = new vis.Network($('map'), {nodes, edges}, {
+      nodes: {shape: 'dot', scaling: {min: 10, max: 38}, font: {size: 15, color: '#142147'}},
+      edges: {color: {color: '#c2cbe8', highlight: '#2f4fc4', hover: '#2f4fc4'}, smooth: false},
+      interaction: {hover: true, navigationButtons: false, zoomView: true},
+      physics: {barnesHut: {springLength: 130, avoidOverlap: .6}}
+    });
+    const show = (heading, list) => {
+      $('picked').replaceChildren(el('h3', heading), ...list.map(i => {
+        const row = el('p'), link = el('a', i.title);
+        link.href = i.url; link.target = '_blank'; link.rel = 'noopener';
+        row.append(link);
+        return row;
+      }));
+    };
+    show(top.length ? 'Tap a bubble or a line to see its stories' : 'No organisations or places in this selection', []);
+    net.on('click', e => {
+      if (e.nodes.length) {
+        const n = e.nodes[0];
+        show(n + ': ' + stats[n].length + ' stories', stats[n]);
+        net.focus(n, {scale: 1.2, animation: true});
+      } else if (e.edges.length) {
+        const key = e.edges[0];
+        show(JSON.parse(key).join(' and '), links[key]);
+      }
+    });
+    $('fit').onclick = () => net.fit({animation: true});
   }
   $('search').oninput = draw;
   draw();
