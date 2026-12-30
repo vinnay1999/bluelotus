@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India news radar</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.9/standalone/umd/vis-network.min.js"></script>
+<style>
+:root{color-scheme:light dark}
+body{font:16px/1.6 system-ui,sans-serif;max-width:760px;margin:auto;padding:16px}
+button,select{font:inherit;padding:8px 14px;margin:4px 4px 4px 0}
+#map{height:420px;border:1px solid #8886;border-radius:8px;background:#fff}
+article{border-bottom:1px solid #8886;padding:8px 0}
+</style></head><body>
+<h1>India news radar</h1>
+<p id="updated"></p>
+<button id="play">Read me the essence</button><button id="stop">Stop</button>
+<p id="brief"></p>
+<select id="theme"></select>
+<h2>Connections</h2><div id="map"></div>
+<h2>News</h2><div id="list"></div>
+<script>
+const $ = id => document.getElementById(id);
+function el(tag, text) { const e = document.createElement(tag); e.textContent = text; return e; }
+fetch('data.json', {cache: 'no-store'}).then(r => r.json()).then(data => {
+  $('updated').textContent = 'Updated: ' + (data.updated || 'not yet');
+  $('brief').textContent = data.brief;
+  $('play').onclick = () => {
+    speechSynthesis.cancel();
+    data.brief.split(/(?<=\.)\s+/).forEach(s => {
+      const u = new SpeechSynthesisUtterance(s); u.lang = 'en-IN'; speechSynthesis.speak(u);
+    });
+  };
+  $('stop').onclick = () => speechSynthesis.cancel();
+  ['All', ...new Set(data.items.map(i => i.theme))].forEach(t => $('theme').append(el('option', t)));
+  function draw() {
+    const t = $('theme').value;
+    const items = data.items.filter(i => t === 'All' ? i.theme !== 'Routine' : i.theme === t).slice(0, 60);
+    const count = {};
+    items.forEach(i => (i.entities || []).forEach(n => count[n] = (count[n] || 0) + 1));
+    const nodes = [], edges = [], used = new Set();
+    items.forEach((i, k) => {
+      const shared = (i.entities || []).filter(n => count[n] > 1);
+      if (!shared.length) return;
+      nodes.push({id: k, label: i.title.slice(0, 30), shape: 'box'});
+      shared.forEach(n => {
+        if (!used.has(n)) { used.add(n); nodes.push({id: 'e:' + n, label: n, color: '#f4c36a'}); }
+        edges.push({from: k, to: 'e:' + n});
+      });
+    });
+    new vis.Network($('map'), {nodes, edges}, {});
+    $('list').replaceChildren(...items.map(i => {
+      const a = document.createElement('article');
+      const link = el('a', i.title); link.href = i.url;
+      a.append(link, el('div', i.summary), el('small', [i.theme, i.stage, i.added].join(' | ')));
+      return a;
+    }));
+  }
+  $('theme').onchange = draw; draw();
+}).catch(() => $('updated').textContent = 'No data yet. Run the bot once.');
+</script></body></html>
