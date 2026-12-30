@@ -1,0 +1,353 @@
+{
+ "brief": "Here is the news brief.\n\nIndia is seeing major developments across infrastructure, finance, energy, and industry. SAIL Rourkela's special plate plant has supplied over one hundred thousand tonnes of specialized steel for national defence and naval applications, while Jindal Stainless supplied material for the National Highways Authority of India's first stainless steel foot overbridge in Odisha. In the energy sector, Mahanagar Gas launched a recruitment drive for three thousand domestic piped natural gas roles in the Mumbai region, SPML Infra won a major power grid substation order in Gujarat, and BHEL received a notice to proceed for Odisha's thermal expansion. In finance, YES Bank approved a massive amalgamation and capital infusion agreement with Sumitomo Mitsui Banking Corporation, and various banks announced branch expansions, board meetings, and executive changes. Meanwhile, mineral exploration and coal mining updates include limestone e-auctions supported by MECL in Jammu and Kashmir, land acquisition notices by Eastern Coalfields Limited, and JSW Steel completing its merger with Piombino Steel.\n\nMy reading\n\nThis news suggests that India is rapidly scaling up its heavy industrial capabilities, domestic infrastructure, and defence manufacturing while aggressively expanding its financial sector and green energy grid. The heavy involvement of public sector undertakings and strategic corporate tie-ups points toward a centralized push for robust national self-reliance and modern regional connectivity.",
+ "items": [
+  {
+   "title": "MECL Supports 3rd Tranche Limestone e-Auction in Jammu and Kashmir",
+   "summary": "Mineral Exploration and Consultancy Limited provided technical support and consultancy to the Ministry of Mines for the third tranche e-auction of limestone blocks in Jammu and Kashmir. The Ministry of Mines launched the latest auction phase offering ten limestone blocks across three districts for composite licences.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "MECL",
+    "Ministry of Mines",
+    "Jammu and Kashmir",
+    "Geological Survey of India",
+    "MSTC"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/mecl-supports-3rd-tranche-limestone-e-auction-in-jammu-and-kashmir/70174",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "SAIL Rourkela Steel Plant Begins ISO 9001 QMS Surveillance Audit",
+   "summary": "SAIL's Rourkela Steel Plant has commenced its first ISO 9001 QMS surveillance audit for the Works area. The three-day review, led by TUV auditors, covers 17 certified departments to verify documentation and process discipline.",
+   "theme": "Routine",
+   "entities": [
+    "SAIL",
+    "Rourkela Steel Plant",
+    "TUV"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/sail-rourkela-steel-plant-begins-iso-9001-qms-surveillance-audit/70175",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "SAIL Rourkela Special Plate Plant Supplies Over 1 Lakh Tonnes of Defence Steel",
+   "summary": "The Special Plate Plant of SAIL's Rourkela Steel Plant has supplied over 100,000 tonnes of specialized steel for India's defence and naval applications. This production supports critical national assets, including combat vehicles, naval warships, missiles, and major infrastructure projects.",
+   "theme": "Defence",
+   "entities": [
+    "SAIL",
+    "Rourkela Steel Plant",
+    "DRDO",
+    "INS Vikrant"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/psu-news/sail-rourkela-special-plate-plant-supplies-over-1-lakh-tonnes-of-defence-steel/70176",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "SAIL Rourkela Director Welcomes President Droupadi Murmu",
+   "summary": "Alok Verma, Director-in-Charge of the Rourkela Steel Plant, formally welcomed the President of India during her visit to Rourkela. The meeting underscored the significance of the major steel facility in Odisha's industrial landscape.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "SAIL",
+    "Rourkela Steel Plant",
+    "Rourkela",
+    "Odisha"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/sail-rourkela-director-alok-verma-welcomes-president-droupadi-murmu/70177",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "J&K Bank Schedules Q3 FY27 Board Meeting for January 22",
+   "summary": "Jammu and Kashmir Bank Limited has scheduled a board meeting for January 22, 2027, to review its financial results for the third quarter and nine months ending December 31, 2026. Additionally, the bank announced a trading-window closure for insiders starting January 1 through January 24, 2027.",
+   "theme": "Finance",
+   "entities": [
+    "J&K Bank"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/jk-bank-sets-q3-fy27-board-meet-for-jan-22/70179",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "KVIC Logs ₹32,505 Crore in Khadi Sales Over Five Years, Backs Nearly 5 Lakh Artisans",
+   "summary": "The Khadi and Village Industries Commission achieved ₹32,505 crore in cumulative Khadi sales over a five-year period while supporting approximately 5 lakh artisans. This growth reflects significant increases in annual sales and wage hikes alongside ongoing modernization and export-focused trademark efforts.",
+   "theme": "Routine",
+   "entities": [
+    "KVIC",
+    "New Delhi",
+    "NIFT",
+    "IIT Kharagpur"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/ministry-of-india-news/kvic-logs-32505-cr-khadi-sales-in-five-years/70180",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "ECL Form-III Notice for Land Possession at Jhanjra Colliery",
+   "summary": "Eastern Coalfields Limited has issued a Form-III notice to acquire 2.024 acres of land at the Jhanjra Project Colliery for mining operations. Landowners are advised to cross-check their records and submit any objections with valid documents within three weeks.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "ECL",
+    "Jhanjra Colliery"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/ecl-form-iii-notice-2-024-acres-at-jhanjra-colliery/70181",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Equitas Small Finance Bank Approves ESOP Grant",
+   "summary": "Equitas Small Finance Bank has approved the grant of 330,000 employee stock options under its existing scheme. The options are priced at ₹47.92 per share and are subject to service and performance vesting conditions.",
+   "theme": "Finance",
+   "entities": [
+    "Equitas Small Finance Bank"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/bank-news/equitas-sfb-grants-3-30-lakh-esops-at-47-92/70182",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Mahanagar Gas Opens Walk-In Drive for 3,000 Domestic PNG Roles Across Mumbai Region",
+   "summary": "Mahanagar Gas Limited has launched a large-scale recruitment drive to hire approximately 3,000 personnel for domestic Piped Natural Gas connections. Walk-in interviews are being held across nine regional offices to support the Ministry of Petroleum and Natural Gas's PNG Drive 3.0 initiative.",
+   "theme": "Energy",
+   "entities": [
+    "Mahanagar Gas Limited",
+    "Ministry of Petroleum and Natural Gas",
+    "Mumbai",
+    "Navi Mumbai",
+    "Thane"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/jobs/mgl-announces-walk-in-drive-for-3000-png-roles/70183",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "HPCL Honors 40 Long-Serving Colleagues in Senior League Season 137",
+   "summary": "Hindustan Petroleum Corporation Limited celebrated Season 137 of its Senior League in December 2026 by honoring 40 employees for decades of service. The initiative highlights the contributions of retiring staff across operations, technical roles, and administration.",
+   "theme": "Routine",
+   "entities": [
+    "HPCL",
+    "Visakh Refinery",
+    "Panipat Plant",
+    "New Delhi"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/hpcl-senior-league-season-137-illustrious-league-40-colleagues-honored-for-decades-of-service-in-december-2026/70184",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Jindal Stainless Supplies Material to NHAI’s First Stainless Steel Foot Overbridge in Odisha",
+   "summary": "Jindal Stainless supplied 50 tonnes of structural stainless steel for the National Highways Authority of India's first stainless steel foot overbridge in Odisha. The recently launched pedestrian bridge on National Highway 16 enhances public safety and accessibility near Puri.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Jindal Stainless",
+    "NHAI",
+    "Odisha",
+    "Puri",
+    "National Highway 16"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/corporate-news/jindal-stainless-supplies-material-to-nhais-first-stainless-steel-foot-overbridge-in-odisha/70185",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "NLC India Invites Bids for 300 MW Solar BOS Works in Gujarat",
+   "summary": "NLC India Limited has invited domestic competitive bids for balance of system works on a 300 MW solar power project in Gujarat on behalf of its subsidiary. The tender represents one part of a larger 900 MW solar order secured from Gujarat Urja Vikas Nigam Limited.",
+   "theme": "Energy",
+   "entities": [
+    "NLC India Limited",
+    "NLC India Renewables Limited",
+    "Gujarat Urja Vikas Nigam Limited",
+    "Gujarat"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/nlc-india-invites-bids-for-300-mw-solar-bos-works-in-gujarat/70186",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "CMPDI Reviews Coal Exploration at Mausingha Block in Jharkhand",
+   "summary": "The Regional Director of CMPDI visited the Mausingha Coal Block in Jharkhand to inspect ongoing coal exploration and drilling operations. During the visit, he interacted with field personnel and encouraged them to meet their annual drilling targets.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "CMPDI",
+    "Mausingha Block",
+    "Jharkhand",
+    "Latehar",
+    "Barkakana"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/cmpdi-reviews-coal-exploration-and-drilling-at-mausingha-block-in-jharkhand/70187",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "SPML Infra Wins ₹532 Cr Power Grid Substation Order in Gujarat",
+   "summary": "SPML Infra Limited has secured a ₹532 crore EPC contract from POWERGRID to build a new Gas Insulated Substation in Kalyanpur, Gujarat. The facility will facilitate the evacuation of 6.5 GW of solar and wind energy from regional renewable zones into the national grid.",
+   "theme": "Energy",
+   "entities": [
+    "SPML Infra",
+    "POWERGRID",
+    "Gujarat",
+    "Kalyanpur",
+    "National Stock Exchange of India"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/psu-news/spml-infra-wins-532-cr-power-grid-substation-order-in-gujarat/70188",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "NBCC Corrects Client Name in Seychelles Work Order Intimation",
+   "summary": "NBCC (India) Limited has issued a correction regarding the client name for a specific project component in a previously announced work order. The update clarifies that the client for the architectural services in Seychelles is the High Commission of India.",
+   "theme": "Infrastructure",
+   "entities": [
+    "NBCC",
+    "High Commission of India",
+    "Seychelles",
+    "BSE Limited",
+    "National Stock Exchange of India"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/nbcc-corrects-client-name-in-206-70-cr-work-order-intimation/70189",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "YES BANK Clears ₹53,180 Cr SMBC Deal & Amalgamation",
+   "summary": "YES BANK's board has approved a major amalgamation and capital-infusion agreement with Sumitomo Mitsui Banking Corporation. The multi-billion-dollar transaction will integrate SMBC's Indian branches and establish it as the bank's promoter, subject to regulatory and shareholder approvals.",
+   "theme": "Finance",
+   "entities": [
+    "YES BANK",
+    "SMBC",
+    "Mumbai",
+    "RBI",
+    "SEBI"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/bank-news/yes-bank-clears-53-180-cr-smbc-deal-amalgamation/70190",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Punjab National Bank Inaugurates 14 New Branches in North Karnataka",
+   "summary": "Punjab National Bank has expanded its regional presence by opening 14 new branches in North Karnataka. The new locations aim to improve financial access and support local sectors like agriculture and MSMEs.",
+   "theme": "Finance",
+   "entities": [
+    "Punjab National Bank",
+    "North Karnataka",
+    "Hubli Circle",
+    "Bengaluru"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/bank-news/punjab-national-bank-inaugurates-14-new-branches-in-north-karnataka/70191",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Dharmendra Pradhan Reviews Ghantapada Pothole Incident in Talcher",
+   "summary": "Union Minister Dharmendra Pradhan chaired a meeting to address a pothole incident in the Talcher Coalfield area and directed authorities to prioritize public safety. He also announced that IIT (ISM) Dhanbad will conduct a scientific study to help formulate a long-term safety and rehabilitation plan.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "Mahanadi Coalfields Limited",
+    "Talcher",
+    "IIT (ISM) Dhanbad",
+    "Sambalpur",
+    "Odisha Government"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/dharmendra-pradhan-reviews-ghantapada-pothole-incident-in-talcher-directs-safety-measures/70192",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Union Bank of India Generates ₹127.28 Crore Business at Patna Meet",
+   "summary": "Union Bank of India hosted a customer meet in Patna to promote its retail and MSME lending solutions. The event successfully generated ₹127.28 crore in total business through active engagement with both existing and prospective clients.",
+   "theme": "Finance",
+   "entities": [
+    "Union Bank of India",
+    "Patna",
+    "Bhagalpur",
+    "Gaya"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/bank-news/union-bank-of-india-generates-127-28-crore-business-at-patna-customer-meet/70193",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "JSW Steel Allots 6.54 Crore Shares in Piombino Steel Merger",
+   "summary": "JSW Steel has allotted over 6.5 million new equity shares to a group entity to complete its merger with Piombino Steel Limited. This corporate restructuring simplifies the group's holding structure while increasing its paid-up share capital by about 2.7%.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "JSW Steel",
+    "Piombino Steel",
+    "JSW Shipping and Logistics",
+    "BSE",
+    "NSE"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/corporate-news/jsw-steel-allots-6-54-crore-shares-in-piombino-steel-merger-dec-2026/70194",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Central Bank of India Appoints Yatin Shelte as Company Secretary",
+   "summary": "The Central Bank of India has appointed Yatin Namdev Shelte as its new Company Secretary and Compliance Officer, succeeding Brij Kishor Patwari. Shelte brings over two decades of banking experience to the role, including extensive regulatory and governance expertise.",
+   "theme": "Finance",
+   "entities": [
+    "Central Bank of India",
+    "IDBI Bank",
+    "Institute of Company Secretaries of India",
+    "University of Mumbai"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/bank-news/central-bank-of-india-appoints-yatin-shelte-as-company-secretary/70195",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "MOIL Receives ₹27.15 Crore Income Tax Demand for AY 2020-21",
+   "summary": "MOIL Limited has received a formal income tax demand of ₹27.15 crore for the 2020-21 assessment year. The company is actively contesting the notice and plans to file an appeal while maintaining that its financial health remains strong.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "MOIL",
+    "Ministry of Steel"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/moil-gets-27-15-crore-income-tax-demand-for-ay-2020-21-dec-2026/70196",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "BHEL Gets LNTP for Odisha's 1,320 MW IB Thermal Expansion",
+   "summary": "Bharat Heavy Electricals Limited received a Limited Notice to Proceed from Odisha Power Generation Corporation for the IB Thermal Power Station expansion. This initial agreement allows BHEL to begin early engineering and procurement work ahead of the main contract.",
+   "theme": "Energy",
+   "entities": [
+    "BHEL",
+    "OPGC",
+    "Odisha",
+    "New Delhi"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/psu-news/bhel-gets-lntp-for-odisha-1320-mw-ib-thermal-expansion/70197",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "PFC Consulting Sells Humnabad and Hebbani Transmission SPVs",
+   "summary": "PFC Consulting has transferred two wholly owned transmission project companies to winning bidders for a combined total of ₹9.94 crore. These special purpose vehicles were sold following competitive bidding processes managed for projects in Karnataka.",
+   "theme": "Energy",
+   "entities": [
+    "PFC Consulting",
+    "Power Grid Corporation of India",
+    "Resonia Limited",
+    "Karnataka"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/psu-news/pfc-consulting-transfers-two-karnataka-transmission-spvs-to-power-grid-and-resonia/70198",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "NTPC Barh Concludes Seven-Day Winter Workshop Under Girl Empowerment Mission",
+   "summary": "NTPC Barh successfully concluded a seven-day winter workshop for young girls participating in its Girl Empowerment Mission. The programme focused on education, life skills, personality development, and self-confidence.",
+   "theme": "Routine",
+   "entities": [
+    "NTPC Barh",
+    "Notre Dame School",
+    "Barh"
+   ],
+   "stage": "completed",
+   "url": "https://www.psuconnect.in/psu-news/ntpc-barh-concludes-seven-day-winter-workshop-under-girl-empowerment-mission/70199",
+   "added": "2026-12-30"
+  }
+ ],
+ "updated": "2026-12-30"
+}
