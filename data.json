@@ -1,6 +1,345 @@
 {
- "brief": "Major financial institutions and public sector undertakings across India are expanding operations and restructuring capital, highlighted by Yes Bank clearing a major amalgamation and capital-infusion agreement with Sumitomo Mitsui Banking Corporation, Canara Bank raising four thousand crore rupees through Tier II bonds, and SBI allotting ten thousand crore rupees in infrastructure bonds. Banks and energy firms are actively strengthening their leadership and technical teams, with UCO Bank hiring artificial intelligence and cyber security advisors, and Mahanagar Gas launching a large-scale recruitment drive for three thousand domestic piped natural gas roles in the Mumbai region. Meanwhile, industrial and energy sectors are advancing major green and infrastructure projects, including SPML Infra winning a five hundred thirty-two crore rupee power grid substation order in Gujarat to evacuate renewable energy, and IIT Madras alumni pledging over eighty-eight crore rupees at their reunion.\n\nMy reading\nIndia is rapidly accelerating its economic and infrastructure modernization through heavy investments in green energy integration, large-scale financial consolidation, and digital and technological advancement.",
+ "brief": "India has crossed three hundred gigawatts of non-fossil power capacity, ranking third globally in renewable energy. Major infrastructure and energy projects are advancing, including new railway lines in Odisha, major transmission network completions, and large corporate tie-ups like Yes Bank securing a multi-billion-dollar deal with SMBC. State-owned firms are expanding into high-tech fields, with Bharat Electronics moving into AI-enabled nuclear energy technology. \n\nMy reading: India is rapidly scaling up its green energy capacity and modernizing core infrastructure while aggressively welcoming private and international capital into banking and technology. This points to a heavily investment-driven economy focused on a dual transition toward renewables and advanced digital and industrial capabilities.",
  "items": [
+  {
+   "title": "ABB India Secures ₹271 Crore Order from Indian Railways for Locomotive Traction Systems",
+   "summary": "ABB India has secured a ₹271 crore order from Indian Railways to supply advanced traction systems for 153 electric locomotives. The contract also includes system integration and an annual maintenance agreement to support railway modernization efforts.",
+   "theme": "Infrastructure",
+   "entities": [
+    "ABB India",
+    "Indian Railways",
+    "Patiala Locomotive Works",
+    "Chittaranjan Locomotive Works"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/railway-news/indian-railways-to-get-advanced-traction-systems-for-153-locomotives-under-abbs-271-crore-order/69755",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "IIT Kharagpur Appoints Prof. Gautam Biswas as Honorary Distinguished Professor",
+   "summary": "IIT Kharagpur has appointed Professor Gautam Biswas as an Honorary Distinguished Professor in its Department of Mechanical Engineering. The internationally recognized researcher and alumnus returns to the institute as it celebrates its Platinum Jubilee.",
+   "theme": "Routine",
+   "entities": [
+    "IIT Kharagpur",
+    "IIT Guwahati",
+    "IIT Kanpur",
+    "CSIR-CMERI"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/education-news/iit-kharagpur-appoints-prof-gautam-biswas-as-honorary-distinguished-professor/69785",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "BEL partners with Core Energy Systems for AI-enabled nuclear energy technology",
+   "summary": "State-run Bharat Electronics Limited has signed an MoU with Core Energy Systems to develop AI-enabled control and instrumentation systems for nuclear power plants. This strategic move marks BEL's expansion from the defense sector into the civilian nuclear energy market.",
+   "theme": "Energy",
+   "entities": [
+    "BEL",
+    "Core Energy Systems"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/hindi-news/bel-expands-into-nuclear-energy-sector/69796",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "CG Power Allots 1 Lakh Shares Under ESOP 2021; Paid-Up Share Capital Rises",
+   "summary": "CG Power and Industrial Solutions Limited has allotted 100,000 equity shares to an eligible employee under its Employee Stock Option Plan 2021. This transaction has resulted in an increase in the company's paid-up equity share capital.",
+   "theme": "Routine",
+   "entities": [
+    "CG Power",
+    "BSE",
+    "National Stock Exchange of India"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/power-sector-news/cg-power-allots-1-lakh-shares-under-esop-2021/69815",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "IIT Kharagpur Prof. Somesh Kumar Conferred ISPS Fellowship",
+   "summary": "Professor Somesh Kumar from IIT Kharagpur has been awarded the Fellowship of the Indian Society for Probability and Statistics for his significant contributions to the field. The recognition was presented at the society's 46th Annual Convention held in Jalgaon.",
+   "theme": "Routine",
+   "entities": [
+    "IIT Kharagpur",
+    "ISPS",
+    "North Maharashtra University"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/education-news/iit-kharagpur-prof-somesh-kumar-conferred-isps-fellowship/69821",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Coal India Appoints Sanoj Kumar Jha as Part-Time Official Director",
+   "summary": "Coal India Limited has appointed Sanoj Kumar Jha as a Part-time Official Director on its board, succeeding Rupinder Brar. Jha, an IAS officer and Additional Secretary in the Ministry of Coal, will serve until further orders.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "Coal India Limited",
+    "Ministry of Coal",
+    "Bombay Stock Exchange",
+    "National Stock Exchange"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/new-faces-in-psus/coal-india-appoints-sanoj-kumar-jha-as-part-time-official-director/69838",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "IIT Delhi Class of 2001 Pledges ₹39.04 Crore for Hostels and Students",
+   "summary": "Alumni from the IIT Delhi Class of 2001 have pledged ₹39.04 crore during their Silver Jubilee reunion. The funds will support student hostels, financial assistance, wellbeing initiatives, and academic departments.",
+   "theme": "Routine",
+   "entities": [
+    "IIT Delhi"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/education-news/iit-delhi-class-of-2001-pledges-39-04-crore-for-hostels-and-students/69856",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Nextpower to Provide Solar Trackers for Evren’s 431 MW Project in Andhra Pradesh",
+   "summary": "Nextpower will supply its terrain-following solar tracking technology for Evren's 431 MW solar project in Tadipatri, Andhra Pradesh. This collaboration marks the first utility-scale deployment of this specific technology in India.",
+   "theme": "Energy",
+   "entities": [
+    "Nextpower",
+    "Evren",
+    "Andhra Pradesh",
+    "Tadipatri",
+    "Hyderabad"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/power-sector-news/nextpower-to-provide-solar-trackers-for-evrens-431-mw-project-in-andhra-pradesh/69893",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Resonia Commissions Udupi-Kasargod Transmission Project",
+   "summary": "Resonia Limited has successfully commissioned the Udupi-Kasargod Transmission Project to enhance power evacuation capacity between Karnataka and Kerala. The new 232 circuit-kilometre corridor strengthens regional electricity connectivity across five southern states.",
+   "theme": "Energy",
+   "entities": [
+    "Resonia Limited",
+    "Udupi Kasargode Transmission Limited",
+    "Karnataka",
+    "Kerala",
+    "Ministry of Environment, Forest and Climate Change"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/power-sector-news/resonia-commissions-udupi-kasargod-project-with-1000-mw-capacity/69903",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "एसजेवीएन को 'नराकास राजभाषा शील्ड-2025-26' का प्रथम पुरस्कार",
+   "summary": "एसजेवीएन लिमिटेड को वर्ष 2025-26 के दौरान राजभाषा नीति के श्रेष्ठ कार्यान्वयन के लिए शिमला में 'नराकास राजभाषा शील्ड' का प्रथम पुरस्कार प्रदान किया गया है। यह सम्मान निगम के अधिकारियों और कर्मचारियों के सामूहिक प्रयासों तथा हिंदी के प्रभावी उपयोग के प्रति उनकी प्रतिबद्धता को दर्शाता है।",
+   "theme": "Routine",
+   "entities": [
+    "एसजेवीएन",
+    "भारतीय रिजर्व बैंक",
+    "शिमला"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/hindi-news/sjvn-awarded-the-first-prize-of-the-narakas-rajbhasha-shield-2025-26/69904",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Thermax Completes Acquisition of FSGE Renewable",
+   "summary": "Thermax Limited has finalized the acquisition of all equity shares in FSGE Renewable Private Limited through its subsidiary, First Energy Private Limited. As a result, FSGE Renewable Private Limited is now a wholly owned step-down subsidiary of Thermax.",
+   "theme": "Energy",
+   "entities": [
+    "Thermax",
+    "FSGE Renewable",
+    "First Energy Private Limited",
+    "BSE",
+    "National Stock Exchange"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/power-sector-news/thermax-completes-acquisition-of-fsge-renewable-makes-it-a-wholly-owned-step-down-subsidiary/69952",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Tarun Chhabra Appointed as BSNL CMD",
+   "summary": "The Government of India has appointed Tarun Chhabra as the Chairman and Managing Director of Bharat Sanchar Nigam Limited for a three-year term. Chhabra joins the state-run telecommunication company after holding senior leadership positions at prominent private sector technology firms like Nokia and Samsung.",
+   "theme": "Digital",
+   "entities": [
+    "BSNL",
+    "Nokia",
+    "Department of Telecommunications",
+    "Samsung Electronics India",
+    "Motorola"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/new-faces-in-psus/who-is-bsnls-new-cmd-tarun-chhabra-appointed/69979",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Cabinet Approves Two Odisha Rail Lines Worth ₹11,220 Crore",
+   "summary": "The Cabinet Committee on Economic Affairs has approved two new railway lines in Odisha to improve coal transportation from the Talcher fields. These projects will be built using a public-private partnership Hybrid Annuity Model, with Indian Railways funding 40% of the cost and a private concessionaire covering the rest.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "Odisha",
+    "Talcher",
+    "Indian Railways",
+    "Cabinet Committee on Economic Affairs"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/railway-news/cabinet-approves-two-odisha-rail-lines-worth-11220-crore/69991",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "SHANTI Act and Private Investment in Nuclear Power",
+   "summary": "The Indian government clarified that private firms can only enter nuclear power generation after enabling rules for the SHANTI Act, 2025 are notified. Critical activities like fuel enrichment and waste management remain strictly under central government control.",
+   "theme": "Energy",
+   "entities": [
+    "Rajya Sabha",
+    "International Monetary Fund"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/power-sector-news/shanti-act-when-can-private-firms-enter-nuclear-power/69994",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Gujarat Industries Power Appoints Amitkumar Shah as Head of HR&A",
+   "summary": "Gujarat Industries Power Company Limited has designated Amitkumar Shah as the Head of Human Resources and Administration. Shah brings over 25 years of professional experience and an MBA in Human Resources to his new role.",
+   "theme": "Energy",
+   "entities": [
+    "Gujarat Industries Power Company Limited",
+    "BSE",
+    "National Stock Exchange of India"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/new-faces-in-psus/gujarat-industries-power-appoints-amitkumar-shah-as-head-of-hr-a/69997",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "India Crosses 300 GW Non-Fossil Capacity and Ranks 3rd Globally in Renewable Energy",
+   "summary": "India surpassed 300 GW of non-fossil power capacity in 2026, reaching 318.48 GW by November and accounting for nearly 56% of total installed electricity. The country achieved its highest-ever annual renewable capacity addition and advanced to third place globally in overall renewable energy capacity.",
+   "theme": "Energy",
+   "entities": [
+    "India",
+    "Brazil",
+    "Ministry of New and Renewable Energy"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/power-sector-news/india-crosses-300-gw-non-fossil-capacity-ranks-3rd-in-global-re/70001",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Tata Power Mundra Plant Section 11 Directions Extended Till May 2027",
+   "summary": "The Ministry of Power has extended the Section 11 directions for Tata Power's Mundra Thermal Plant until May 31, 2027. This regulatory update was officially communicated by the company to the stock exchanges.",
+   "theme": "Energy",
+   "entities": [
+    "Tata Power",
+    "Mundra Thermal Plant",
+    "Ministry of Power",
+    "Government of India"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/power-sector-news/tata-power-mundra-plant-section-11-directions-extended-till-may-2027/70002",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Vice-President C. P. Radhakrishnan Addresses 5th Global Tamil Diaspora Conference",
+   "summary": "Vice-President C. P. Radhakrishnan urged the Tamil diaspora at a conference in Kanniyakumari to preserve their language, culture, and heritage. He also highlighted how India's Free Trade Agreements and central development programmes can drive economic growth and industrial expansion in Tamil Nadu.",
+   "theme": "Routine",
+   "entities": [
+    "Vivekananda Kendra",
+    "Akhanda Tamil Ulagam",
+    "Tamil Nadu",
+    "Sri Lanka"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/president-of-india-news/vp-radhakrishnan-at-global-tamil-diaspora-conference-kanniyakumari/70031",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "President Droupadi Murmu Confers Pradhan Mantri Rashtriya Bal Puraskar on 22 Children",
+   "summary": "President Droupadi Murmu presented the Pradhan Mantri Rashtriya Bal Puraskar to 22 exceptional children in New Delhi on Veer Bal Diwas. She emphasized the importance of supporting youth development, quality education, and physical activity over excessive screen time.",
+   "theme": "Routine",
+   "entities": [
+    "New Delhi",
+    "Government of India"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/president-of-india-news/president-droupadi-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/70035",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Adani Green Energy Company Secretary Pragnesh Darji Steps Down",
+   "summary": "Pragnesh Darji has stepped down as Company Secretary and Compliance Officer of Adani Green Energy Limited after serving nearly a decade in the role. He is transitioning to a new position within the broader Adani portfolio of companies.",
+   "theme": "Routine",
+   "entities": [
+    "Adani Green Energy Limited",
+    "Adani Power",
+    "Mumbai"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/power-sector-news/adani-green-energy-cs-pragnesh-darji-steps-down-after-10-years/70043",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Adani Power Appoints Pragnesh Darji as Company Secretary and Compliance Officer",
+   "summary": "Adani Power has appointed Pragnesh Darji as its new Company Secretary and Compliance Officer, effective December 28, 2026. This leadership change reinforces the company's corporate governance and regulatory compliance functions.",
+   "theme": "Energy",
+   "entities": [
+    "Adani Power",
+    "Mumbai",
+    "Adani Group"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/power-sector-news/adani-power-appoints-pragnesh-darji-as-company-secretary-and-compliance-officer/70055",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Tata Power Seeks Approval for Sanjay Banga as CEO & Managing Director",
+   "summary": "Tata Power has issued a postal ballot notice to seek shareholder approval for appointing Sanjay Banga as its new CEO and Managing Director. The proposed five-year term is scheduled to begin on May 1, 2027.",
+   "theme": "Energy",
+   "entities": [
+    "Tata Power",
+    "Tata Power Renewable Energy",
+    "Tata Power Delhi Distribution",
+    "NSDL",
+    "BSE"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/power-sector-news/tata-power-seeks-approval-for-sanjay-banga-as-ceo-managing-director/70074",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "India’s Operational Metro Network Expands to 1,216 km Across 26 Cities",
+   "summary": "India's operational metro rail network has expanded significantly to 1,216 kilometers across 26 cities since 2014. The growth highlights substantial ongoing investments and progress in urban mass transit infrastructure nationwide.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Rajya Sabha",
+    "Delhi-NCR",
+    "Chennai Metro Rail Limited",
+    "Tamil Nadu",
+    "Ministry of Housing and Urban Affairs"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/railway-news/india-metro-network-reaches-1216-km-across-26-cities/70082",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "MECL Signs MoU with MOIL and HLL for AMRIT Pharmacy Access in Nagpur",
+   "summary": "Mineral Exploration and Consultancy Limited has signed a tripartite agreement with MOIL Limited and HLL Lifecare Limited to allow its employees and retirees to access the AMRIT Pharmacy at MOIL Hospital in Nagpur. Beneficiaries can purchase discounted medicines and surgical items using valid prescriptions and company identification cards.",
+   "theme": "Safety",
+   "entities": [
+    "MECL",
+    "MOIL",
+    "HLL Lifecare",
+    "Nagpur"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/memorandum-of-understanding/mecl-signs-pact-with-moil-and-hll-so-employees-and-retirees-can-use-amrit-pharmacy-in-nagpur/70201",
+   "added": "2026-12-30"
+  },
+  {
+   "title": "Chinakuri Mine: ECL Gives Extra ₹10,000 to 25 Families as Rescue Drags On",
+   "summary": "Eastern Coalfields Limited has provided an additional cash payment of ₹10,000 to twenty-five families waiting near the Chinakuri mine as rescue operations continue. Meanwhile, compensation has been disbursed to victims' families while dewatering efforts face delays due to a pipeline leak.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "Eastern Coalfields Limited",
+    "Chinakuri mine",
+    "Asansol"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/chinakuri-mine-ecl-gives-extra-10000-to-25-families-as-rescue-drags-on/70202",
+   "added": "2026-12-30"
+  },
   {
    "title": "IIT Madras Alumni Pledge Over ₹88 Crore at Reunion 2026",
    "summary": "Alumni of IIT Madras have pledged more than ₹88 crore during Reunion 2026 to support institutional development and student initiatives. The Class of 1986 led the contributions with a record-breaking ₹50 crore gift during their Ruby Reunion.",
