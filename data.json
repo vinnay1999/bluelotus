@@ -1,6 +1,363 @@
 {
- "brief": "India has crossed three hundred gigawatts of non-fossil power capacity, ranking third globally in renewable energy. Major infrastructure and energy projects are advancing, including new railway lines in Odisha, major transmission network completions, and large corporate tie-ups like Yes Bank securing a multi-billion-dollar deal with SMBC. State-owned firms are expanding into high-tech fields, with Bharat Electronics moving into AI-enabled nuclear energy technology. \n\nMy reading: India is rapidly scaling up its green energy capacity and modernizing core infrastructure while aggressively welcoming private and international capital into banking and technology. This points to a heavily investment-driven economy focused on a dual transition toward renewables and advanced digital and industrial capabilities.",
+ "brief": "Indian Railways has approved a survey for a rail line with a bridge across the Hooghly River, while its Vande Bharat Sleeper services recorded high occupancy. Freight loading grew, and Mumbai’s Lokmanya Tilak Terminus received a redevelopment approval. Prime Minister Narendra Modi proposed global initiatives at G20 Miami, and India surpassed 300 gigawatts of non-fossil power capacity. Major banking and infrastructure deals were announced, including NVIDIA investing in an L&T AI compute unit and Yes Bank clearing a major amalgamation.\n\nMy reading:\nThese developments suggest that India is rapidly accelerating its physical and digital infrastructure while aggressively anchoring its growth in green energy and international technological partnerships.",
  "items": [
+  {
+   "title": "Indian Railways Approves Survey for Kakdwip-Gangasagar Rail Line with 4.5 km Hooghly Bridge",
+   "summary": "Indian Railways has approved a final location survey for a new 34 km rail line connecting Kakdwip to Gangasagar in West Bengal. The project includes constructing a major 4.5 km bridge across the Hooghly River to improve pilgrimage and tourist access to Sagar Island.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Indian Railways",
+    "West Bengal",
+    "Gangasagar",
+    "Sagar Island"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/railway-news/indian-railways-approves-survey-for-kakdwip-gangasagar-rail-line-with-4-5-km-hooghly-bridge/68581",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "PM Modi Congratulates Alberto Núñez Feijóo on Spain Election Win",
+   "summary": "Indian Prime Minister Narendra Modi congratulated Alberto Núñez Feijóo on the Partido Popular's victory in Spain's recent general election. Modi expressed a desire to work closely together to strengthen bilateral ties and promote mutual prosperity.",
+   "theme": "Routine",
+   "entities": [
+    "Partido Popular",
+    "Spain",
+    "India",
+    "Vox",
+    "Congress of Deputies"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/prime-minister-of-india-news/pm-modi-congratulates-spains-feijoo-on-election-win/68715",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "PM Modi Welcomes Rajya Sabha Passage of Women's Reservation Bills",
+   "summary": "Prime Minister Narendra Modi hailed the Rajya Sabha's passage of women's reservation bills as a crucial milestone for the nation's progress. He emphasized that women's empowerment is essential for building a developed India.",
+   "theme": "Routine",
+   "entities": [
+    "Rajya Sabha",
+    "Press Information Bureau",
+    "New Delhi"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/prime-minister-of-india-news/pm-modi-calls-rajya-sabha-passage-of-womens-reservation-bills-a-milestone-towards-viksit-bharat/68829",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Vande Bharat Sleeper Services Record 112% Occupancy, Carry Over 6.31 Lakh Passengers Till November 2026",
+   "summary": "Indian Railways' Vande Bharat Sleeper services achieved an impressive overall occupancy rate of 112% across three key routes. The trains successfully transported over 6.31 lakh passengers, reflecting strong demand for modern long-distance rail travel.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Indian Railways",
+    "Howrah",
+    "Guwahati",
+    "Banaras",
+    "Delhi",
+    "Mumbai",
+    "Bengaluru"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/railway-news/vande-bharat-sleeper-trains-record-112-occupancy-till-nov-2026/68892",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Indian Railways Records 4.54% Growth in Freight Loading During April–November 2026",
+   "summary": "Indian Railways reported a 3.63% increase in freight loading for November 2026, driven by growth in raw materials for steel plants, domestic coal, and food grains. Cumulative freight loading for the April–November period also grew by 4.54% compared to the previous year.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Indian Railways",
+    "Ministry of Railways"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/railway-news/indian-railways-records-4-54-growth-in-freight-loading-during-april-november-2026/68911",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Indian Railways Approves ₹468 Crore LTT Redevelopment Project in Mumbai",
+   "summary": "Indian Railways has approved a ₹468 crore redevelopment project for the Lokmanya Tilak Terminus in Mumbai to boost train-handling capacity. The project will add new platforms, maintenance facilities, and passenger amenities such as lifts, escalators, and foot overbridges.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Indian Railways",
+    "Lokmanya Tilak Terminus",
+    "Mumbai",
+    "Kurla",
+    "Central Railway"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/railway-news/indian-railways-approves-468-crore-ltt-redevelopment-project-in-mumbai-to-handle-47-more-train-pairs-daily/69204",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Achilles opens new offices in San Juan",
+   "summary": "Achilles has opened new offices in San Juan to strengthen its presence in Argentina's growing mining sector. The expansion builds on the 2025 acquisition of InfoControl and aims to support local suppliers in meeting global industry standards.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "Achilles",
+    "San Juan",
+    "Argentina",
+    "InfoControl",
+    "Mumbai"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/international-news/achilles-opens-new-offices-in-san-juan-strengthening-its-commitment-to-argentinas-mining-industry/69342",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "DGPC Signs USD 250 Million ADB Financing for 180 MW Bunakha Hydropower Project in Bhutan",
+   "summary": "Druk Green Power Corporation Limited has secured a USD 250 million financing agreement with the Asian Development Bank to develop the Bunakha Hydropower Project in Bhutan. The 180 MW reservoir project aims to strengthen energy security, boost dry-season generation at downstream facilities, and support broader economic activities.",
+   "theme": "Energy",
+   "entities": [
+    "DGPC",
+    "ADB",
+    "Bhutan",
+    "Bunakha Hydropower Private Limited",
+    "DHI"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/international-news/dgpc-signs-usd-250-million-adb-financing-for-180-mw-bunakha-hydropower-project-in-bhutan/69345",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "NGK Obtains Approval in Principle from ClassNK for Shipboard CO2 Capture System",
+   "summary": "NGK Corporation has received an Approval in Principle from ClassNK for its shipboard CO2 capture system, which adapts Direct Air Capture technology for maritime use. The compact, dry-process system aims to help the shipping industry reduce greenhouse gas emissions.",
+   "theme": "Energy",
+   "entities": [
+    "NGK Corporation",
+    "ClassNK",
+    "International Maritime Organization"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/international-news/ngk-obtains-approval-in-principle-from-classnk-for-shipboard-co2-capture-system-applying-direct-air-capture-technologies/69387",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "NVIDIA Invests in L&T's AI Compute Unit",
+   "summary": "NVIDIA has acquired a 14.04% stake in L&T's subsidiary LTN Compute for Rs 218.60 crore. Meanwhile, parent unit Vyoma invested an additional Rs 1,238.50 crore to maintain a majority holding of 85.96%.",
+   "theme": "Digital",
+   "entities": [
+    "NVIDIA",
+    "L&T",
+    "Vyoma.AI",
+    "LTN Compute",
+    "BSE"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/international-news/nvidia-invests-rs-2186-cr-for-14-04-in-l-t-ai-unit/69410",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "KfW Lends About ₹2,000 Crore for Gurugram's Cyber City Metro Line",
+   "summary": "India and KfW Development Bank have signed a €200 million loan agreement to help finance the 28.5 km Gurugram Metro corridor. The funding supports the construction of a new elevated transit line featuring 27 stations to improve regional connectivity.",
+   "theme": "Infrastructure",
+   "entities": [
+    "KfW",
+    "Gurugram Metro Rail Limited",
+    "Department of Economic Affairs",
+    "Gurugram",
+    "Cyber City"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/international-news/kfw-signs-2000-crore-loan-for-gurugram-metro-line/69437",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "एसईसीएल में 66 विभागीय सुरक्षा प्रहरियों का बुनियादी प्रशिक्षण पूरा",
+   "summary": "South Eastern Coalfields Limited completed a one-month basic training program for 66 departmental security guards in Bilaspur. The training focused on discipline, weapon handling, and mental concentration to enhance security operations.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "SECL",
+    "Bilaspur",
+    "Coal India",
+    "MDI Bilaspur",
+    "Indira Vihar"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/hindi-news/secl-suraksha-prahari-prashikshan-mdi-bilaspur-66-prashikshit/69481",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "PM Modi Calls for Clean Cooking Pact, Grid Supply Chain and Global South AI Fund at G20 Miami",
+   "summary": "Prime Minister Narendra Modi proposed new global initiatives for clean energy, critical minerals recycling, and artificial intelligence access during the G20 Leaders' Summit in Miami. He also highlighted India's domestic renewable and nuclear targets while the summit adopted the G20 Doral Declaration.",
+   "theme": "Energy",
+   "entities": [
+    "Miami",
+    "India",
+    "United Kingdom"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/prime-minister-of-india-news/pm-modi-calls-for-clean-cooking-pact-grid-supply-chain-and-global-south-ai-fund-at-g20-miami/69513",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "India, Netherlands Discuss Tax Dispute Resolution at BAPA and MAP Seminar",
+   "summary": "Tax authorities and professionals from India and the Netherlands recently met in Amstelveen to discuss bilateral tax cooperation and dispute resolution. The seminar focused on improving tax certainty and utilizing Advance Pricing Agreements and Mutual Agreement Procedures for cross-border businesses.",
+   "theme": "Finance",
+   "entities": [
+    "India",
+    "Netherlands",
+    "KPMG",
+    "CBDT"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/international-news/india-netherlands-bapa-map-seminar-held-in-amstelveen/69589",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "MSTC Guwahati receives Rajbhasha Chal Vaijayanti Shield",
+   "summary": "MSTC Limited's North East branch office in Guwahati has been awarded the third prize under the Rajbhasha Chal Vaijayanti Shield scheme for 2025-26. The award recognizes the company's efforts in promoting the implementation and use of the Hindi language.",
+   "theme": "Routine",
+   "entities": [
+    "MSTC Limited",
+    "गुवाहाटी",
+    "कोलकाता",
+    "इस्पात मंत्रालय"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/hindi-news/msctc-guwahati-rajbhasha-chal-vaijayanti-shield-tritiya-puraskar/69633",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Tata Power-DDL and Bhutan Power Corporation Sign MoU for Power Sector Cooperation",
+   "summary": "Tata Power Delhi Distribution Limited has signed a five-year MoU with Bhutan Power Corporation to collaborate on modernizing the electricity distribution sector. The partnership will focus on technical cooperation, smart grid technologies, renewable energy integration, and workforce training.",
+   "theme": "Energy",
+   "entities": [
+    "Tata Power-DDL",
+    "Bhutan Power Corporation"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/power-sector-news/tata-power-ddl-signs-5-year-mou-with-bhutan-power-corporation-for-power-sector-cooperation/69665",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "KP Group Briefs Gujarat Chief Minister on Battery, AI Data Centre, Offshore Wind and Elder-Care Projects",
+   "summary": "KP Group's leadership met with Gujarat's Chief Minister to present four major industrial, technological, and social development initiatives in the state. The projects include a battery manufacturing and storage park currently under construction, alongside proposed data center, wind tower, and elder-care developments.",
+   "theme": "Energy",
+   "entities": [
+    "KP Group",
+    "Gujarat",
+    "Bharuch",
+    "Dahej",
+    "Dholera"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/power-sector-news/kp-group-briefs-gujarat-cm-on-battery-ai-and-wind-projects/69718",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Vedanta Power Seeks Shareholder Nod for FY27 Related Party Deals",
+   "summary": "Vedanta Power Limited has issued a Postal Ballot Notice to seek shareholder approval for material related party transactions for the 2026-27 financial year. The voting process will be conducted entirely through remote e-voting closing on January 18, 2027.",
+   "theme": "Energy",
+   "entities": [
+    "Vedanta Power Limited",
+    "BSE",
+    "NSE",
+    "Vedanta Limited",
+    "KFin Technologies Limited"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/power-sector-news/vedanta-power-seeks-shareholder-nod-for-fy27-related-party-deals/69726",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "IRFC signs ₹8,000 crore loan agreements with NTPC Mining and Sinnar Thermal Power",
+   "summary": "Indian Railway Finance Corporation has signed loan agreements worth ₹8,000 crore with NTPC Mining Limited and Sinnar Thermal Power Limited, disbursing ₹6,430 crore. This move expands the railway financier's portfolio into the power and mining sectors.",
+   "theme": "Energy",
+   "entities": [
+    "IRFC",
+    "NTPC Mining Limited",
+    "Sinnar Thermal Power Limited",
+    "NTPC",
+    "Indian Railways"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/psu-news/irfc-signs-8-000-crore-loans-with-ntpc-arm-stpl/70203",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "NTPC Green Energy Declares 15.75 MW Vanki Wind Project Capacity Commercial",
+   "summary": "NTPC Green Energy Limited has announced the commercial operation of an additional 15.75 MW capacity at its Vanki Wind Energy Project in Gujarat. This latest addition increases the group's total commercial renewable capacity to 11,452.64 MW.",
+   "theme": "Energy",
+   "entities": [
+    "NTPC Green Energy",
+    "Kutch",
+    "Gujarat",
+    "NTPC Renewable Energy",
+    "SECI"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/psu-news/ntpc-green-energy-declares-15-75-mw-vanki-wind-project-capacity-commercial/70204",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Engineers India Limited Promotes Ravindra Kumar Medhavi & Rajesh Sinha as EDs",
+   "summary": "Engineers India Limited has announced the assumption of charge by Ravindra Kumar Medhavi and Rajesh Sinha as Executive Directors. Both officials bring decades of engineering and project management experience to their new leadership roles within the company.",
+   "theme": "Routine",
+   "entities": [
+    "Engineers India Limited",
+    "Delhi College of Engineering",
+    "Numaligarh Refinery",
+    "Kochi Refinery"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/new-faces-in-psus/eil-elevates-two-senior-officials-as-executive-directors/70205",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Garjanbahal OCP Achieves 13 MT Coal Production Target",
+   "summary": "Garjanbahal Open Cast Project has successfully reached its annual coal production target of 13 million tonnes. This achievement underscores the strong operational performance and dedication of the project team.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "Garjanbahal OCP",
+    "M Mahanadi Coalfields Limited",
+    "Coal India Limited",
+    "Basundhara Area",
+    "Sambalpur"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/psu-news/garjanbahal-ocp-of-mcl-achieves-13-mt-coal-production-meets-aap-target/70206",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "NMDC Steel Lights Up Lime Kiln-1 at Nagarnar Plant",
+   "summary": "NMDC Steel Limited has achieved a key commissioning milestone by successfully lighting up Lime Kiln-1 at its Nagarnar plant. This development ends nearly three years of reliance on imported calcined lime, enhancing the company's operational self-reliance.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "NMDC Steel Limited",
+    "Nagarnar"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/psu-news/nmdc-steel-limited-lights-up-lime-kiln-1-at-nagarnar-plant/70207",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "New Rules From 1 January 2027: What Salaried Employees and Pensioners Should Check",
+   "summary": "Upcoming banking and tax regulations introduce changes to transaction SMS alerts, fraud reporting liability, and income tax deadlines starting in early 2027. Additionally, quarterly small savings rates and government allowances are scheduled for regular updates.",
+   "theme": "Finance",
+   "entities": [
+    "Reserve Bank of India",
+    "HDFC Bank",
+    "ICICI Bank",
+    "Finance Ministry"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/news/1-january-2027-bank-sms-upi-fraud-itr-rules-change/70208",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Comparison of Special Fixed Deposits Across 11 Public Sector Banks",
+   "summary": "Public sector banks offer special fixed deposits for unusual tenures ranging from 400 to 700 days with varying interest rates. Investors should compare annual rates and tenure lengths rather than just focusing on total returns.",
+   "theme": "Finance",
+   "entities": [
+    "Punjab & Sind Bank",
+    "Central Bank of India",
+    "SBI",
+    "Bank of Baroda",
+    "PNB"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/news/5-lakh-special-fd-psu-bank-returns-compared/70209",
+   "added": "2026-12-31"
+  },
   {
    "title": "ABB India Secures ₹271 Crore Order from Indian Railways for Locomotive Traction Systems",
    "summary": "ABB India has secured a ₹271 crore order from Indian Railways to supply advanced traction systems for 153 electric locomotives. The contract also includes system integration and an annual maintenance agreement to support railway modernization efforts.",
@@ -1020,5 +1377,5 @@
    "added": "2026-12-30"
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
