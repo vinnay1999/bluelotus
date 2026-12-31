@@ -1,6 +1,342 @@
 {
- "brief": "Indian Railways has approved a survey for a rail line with a bridge across the Hooghly River, while its Vande Bharat Sleeper services recorded high occupancy. Freight loading grew, and Mumbai’s Lokmanya Tilak Terminus received a redevelopment approval. Prime Minister Narendra Modi proposed global initiatives at G20 Miami, and India surpassed 300 gigawatts of non-fossil power capacity. Major banking and infrastructure deals were announced, including NVIDIA investing in an L&T AI compute unit and Yes Bank clearing a major amalgamation.\n\nMy reading:\nThese developments suggest that India is rapidly accelerating its physical and digital infrastructure while aggressively anchoring its growth in green energy and international technological partnerships.",
+ "brief": "New railway infrastructure projects have been launched, including the Kanpur Express and the successful electrical energisation of the Surat to Bilimora section of the Mumbai to Ahmedabad bullet train corridor. Indian Railways has also approved new rail lines in Odisha, a survey for a Kakdwip to Gangasagar rail line with a Hooghly bridge, and a redevelopment project for the Lokmanya Tilak Terminus in Mumbai, while the operational metro network has expanded to 1,216 kilometers across 26 cities. In the energy sector, India has surpassed 300 GW of non-fossil power capacity, ranking third globally. Major financial agreements and corporate developments include Yes Bank approving a multi-billion-dollar deal and amalgamation with Sumitomo Mitsui Banking Corporation, NVIDIA acquiring a stake in L&T's AI compute unit, and NTPC Green Energy inviting bids for a massive 6,310 MW battery storage system.\n\nMy Reading\n\nThis news suggests that India is rapidly accelerating its national modernization through massive capital investments in high-speed and conventional rail networks, rapid urban metro expansion, and a decisive pivot toward renewable energy generation and storage. The heavy involvement of major public sector undertakings alongside strategic international financial partnerships points to a coordinated push to scale up heavy industrial capacity, technological self-reliance, and robust digital infrastructure for future economic growth.",
  "items": [
+  {
+   "title": "New Kanpur Express Flagged Off; Connects Kanpur to Delhi",
+   "summary": "Union Minister for Railways Ashwini Vaishnaw and MP Ramesh Awasthi inaugurated the new daily Kanpur Express connecting Kanpur and Delhi. Additionally, the minister announced major railway infrastructure projects including an elevated track and a proposed bullet train corridor.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Kanpur",
+    "Delhi",
+    "Anand Vihar Terminal",
+    "Anwarganj",
+    "Mandhana"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/railway-news/new-kanpur-express-flagged-off-connects-kanpur-to-delhi/67996",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "First Section of Mumbai–Ahmedabad Bullet Train to Be Energised on Nov 20",
+   "summary": "The Surat-to-Billimora section of the Mumbai-Ahmedabad High-Speed Rail Corridor is scheduled for electrical energisation on November 20, 2026. This milestone initiates the first operational testing phase for India's bullet train project, prompting safety advisories for nearby residents.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Mumbai",
+    "Ahmedabad",
+    "Surat",
+    "Bilimora"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/railway-news/first-section-of-mumbai-ahmedabad-bullet-train-to-be-energised-on-nov-20/68089",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Surat–Bilimora Section of Mumbai–Ahmedabad Bullet Train Corridor Successfully Energised",
+   "summary": "The Overhead Equipment system on the Surat–Bilimora section of the Mumbai–Ahmedabad high-speed rail corridor was successfully energised on November 20, 2026. This milestone enables the progression of technical testing and brings the project closer to its trial phase.",
+   "theme": "Energy",
+   "entities": [
+    "Surat",
+    "Bilimora",
+    "Navsari",
+    "Gujarat"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/railway-news/surat-bilimora-section-of-bullet-train-corridor-energised/68226",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "PM Modi Greets Nation on Guru Nanak Dev Ji's Parkash Purab",
+   "summary": "Prime Minister Narendra Modi extended his warm wishes to citizens across the country on the occasion of Sri Guru Nanak Dev Ji's Parkash Purab. He emphasized that the founder of Sikhism's teachings of kindness, unity, and collective welfare continue to guide humanity.",
+   "theme": "Routine",
+   "entities": [
+    "PIB"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/prime-minister-of-india-news/pm-modi-greets-nation-on-guru-nanak-dev-ji-parkash-purab/68320",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "PM Modi Pays Homage to Babasaheb Ambedkar on Constitution Day",
+   "summary": "Prime Minister Narendra Modi extended greetings to the nation on Constitution Day and paid homage to Dr. B.R. Ambedkar and the Constituent Assembly. He highlighted the Constitution as an invaluable heritage guiding India toward the goal of a developed nation.",
+   "theme": "Routine",
+   "entities": [
+    "New Delhi"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/prime-minister-of-india-news/pm-modi-pays-homage-to-babasaheb-ambedkar-on-constitution-day-shares-sanskrit-subhashitam/68436",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Rishikesh-Karnaprayag Rail: 6.59 km Tunnel-14 Breakthrough Achieved in Rudraprayag",
+   "summary": "Indian Railways has achieved the main breakthrough for the 6.59 km Tunnel-14 on the Rishikesh-Karnaprayag rail project in Uttarakhand. The milestone connects the two excavated sections using specialized engineering techniques to overcome challenging soil and rock conditions.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Indian Railways",
+    "Rail Vikas Nigam Limited",
+    "Press Information Bureau",
+    "Rudraprayag",
+    "Uttarakhand"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/railway-news/rishikesh-karnaprayag-rail-6-59-km-tunnel-14-breakthrough-achieved-in-rudraprayag/68518",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "President Droupadi Murmu Reviews Autumn Term 2026 Passing Out Parade at Indian Naval Academy",
+   "summary": "President Droupadi Murmu reviewed the Autumn Term 2026 Passing Out Parade at the Indian Naval Academy in Ezhimala, Kerala. She congratulated the graduating cadets and highlighted the critical link between maritime security and national economic well-being.",
+   "theme": "Defence",
+   "entities": [
+    "Indian Naval Academy",
+    "Indian Navy",
+    "Indian Coast Guard"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/president-of-india-news/president-droupadi-murmu-reviews-autumn-term-2026-passing-out-parade-at-indian-naval-academy/68556",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "NTPC Green Energy Gets IND AAA Rating for ₹5,000 Cr NCDs",
+   "summary": "India Ratings and Research has assigned its highest IND AAA rating to NTPC Green Energy's proposed ₹5,000 crore non-convertible debentures. The rating is supported by strong operational linkages with its parent company, NTPC Limited, and predictable revenue streams.",
+   "theme": "Energy",
+   "entities": [
+    "NTPC Green Energy",
+    "India Ratings and Research",
+    "NTPC Limited",
+    "CRISIL"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/psu-news/ntpc-green-energy-gets-ind-aaa-rating-for-5000-cr-ncds/70210",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "JSW Energy, KPCL Sign JV for 1,600 MW Godhna Power Plant",
+   "summary": "JSW Energy and Karnataka Power Corporation Limited have signed a joint venture agreement to build the 1,600 MW Godhna Thermal Power Plant in Chhattisgarh. The project, estimated to cost ₹19,200 crore, aims to help meet Karnataka's growing electricity demand.",
+   "theme": "Energy",
+   "entities": [
+    "JSW Energy",
+    "KPCL",
+    "Chhattisgarh",
+    "Karnataka",
+    "Janjgir"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/power-sector-news/jsw-energy-kpcl-sign-jv-for-1600-mw-godhna-power-plant/70211",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Shongtong Karchham HEP Unit-3 Stator Lowered",
+   "summary": "Himachal Pradesh Power Corporation Limited successfully lowered the generator stator for Unit-3 of the Shongtong Karchham Hydroelectric Project. This milestone advances the construction of the 450 MW facility, which is now targeting commissioning in early 2027.",
+   "theme": "Energy",
+   "entities": [
+    "HPPCL",
+    "Kinnaur",
+    "ANDRITZ HYDRO"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/shongtong-karchham-hep-unit-3-stator-lowered-450-mw-update/70212",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "NDL Ventures Completes Hinduja Leyland Finance Merger",
+   "summary": "NDL Ventures has completed its merger with Hinduja Leyland Finance, establishing vehicle and commercial lending as its core business. The integration proceeds while an independent review of HLFL's loan balances remains ongoing.",
+   "theme": "Finance",
+   "entities": [
+    "NDL Ventures",
+    "Hinduja Leyland Finance",
+    "Ashok Leyland",
+    "National Company Law Tribunal",
+    "Reserve Bank of India"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/corporate-news/ndl-ventures-completes-hinduja-leyland-finance-merger/70213",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Madgaon Station: Foundation Laid for 12 m Footbridge and New Aquem Building",
+   "summary": "Goa's Chief Minister laid the foundation stone for a new foot overbridge and station building at Madgaon Railway Station. The project aims to improve passenger access and ease congestion as part of a broader redevelopment initiative.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Madgaon Railway Station",
+    "Konkan Railway Corporation Limited",
+    "Goa government"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/madgaon-station-foundation-laid-for-12-m-footbridge-and-new-aquem-building/70214",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Adani Power Receives ₹17 Crore GST Demand Order",
+   "summary": "Adani Power announced that tax authorities in Ranchi have issued a GST demand order of approximately ₹17 crore over alleged excess input tax credit. The company stated it plans to appeal the decision and does not expect any material impact on its financial operations.",
+   "theme": "Energy",
+   "entities": [
+    "Adani Power",
+    "Ranchi"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/power-sector-news/adani-power-gets-17-crore-gst-demand-order-from-ranchi-office/70215",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "SBI Life's Tax Demand Cut 76% to ₹129 Crore After Rectification",
+   "summary": "SBI Life Insurance received a rectification order that significantly reduced its income tax demand for the 2023-24 financial year. The company is still pursuing an appeal regarding the remaining tax amount.",
+   "theme": "Finance",
+   "entities": [
+    "SBI Life",
+    "Mumbai"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/insurance/sbi-lifes-tax-demand-cut-76-to-129-crore-after-rectification/70216",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Hindustan Shipyard Wins Two Excellence Awards at NCQC-2026",
+   "summary": "Hindustan Shipyard Limited received two Excellence awards in the Lean Quality Circle category at the 40th National Convention on Quality Concepts. The recognition highlights the company's successful innovative projects in plant maintenance and engineering.",
+   "theme": "Routine",
+   "entities": [
+    "Hindustan Shipyard Limited",
+    "SOA University",
+    "Bhubaneswar"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/award/hindustan-shipyard-limited-wins-two-excellence-awards-at-ncqc-2026/70217",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Bijoy R. Nair Takes Charge as Director General of NPTI Faridabad",
+   "summary": "Shri Bijoy R. Nair has taken charge as the 25th Director General of the National Power Training Institute in Faridabad. He brings nearly thirty years of experience in the power and hydropower sectors to his new leadership role.",
+   "theme": "Energy",
+   "entities": [
+    "NPTI",
+    "Ministry of Power",
+    "NHPC",
+    "NERIST",
+    "NTPC School of Business"
+   ],
+   "stage": "appointed",
+   "url": "https://www.psuconnect.in/new-faces-in-psus/bijoy-r-nair-takes-charge-as-director-general-of-npti-faridabad/70218",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "EIL Bids Farewell to Executive Director Snigdho Majumdar After 35+ Years of Service",
+   "summary": "Engineers India Limited recently bid farewell to Executive Director Snigdho Majumdar following his tenure of over three and a half decades. Colleagues praised his extensive contributions across engineering, energy, and project management sectors throughout his long career.",
+   "theme": "Routine",
+   "entities": [
+    "EIL",
+    "New Delhi"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/eil-bids-farewell-to-executive-director-snigdho-majumdar-after-35-years-of-service/70219",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Best Health Insurance for Parents: A Guide for PSU and Government Employees",
+   "summary": "This article provides a comprehensive guide for public sector and government employees on selecting supplemental health insurance for their ageing parents. It compares various health insurance plans and highlights key factors to consider, such as pre-existing conditions, waiting periods, and network hospitals.",
+   "theme": "Safety",
+   "entities": [
+    "HDFC ERGO",
+    "ManipalCigna Health Insurance",
+    "Star Health",
+    "Care Health Insurance",
+    "Niva Bupa"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/insurance/best-health-insurance-for-parents-a-guide-for-psu-and-government-employees/70220",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "5 IAS Officers Re-designated as Director",
+   "summary": "The Department of Personnel & Training has re-designated five senior officers from the 2013 batch to the Director level under the Central Staffing Scheme. These personal promotions allow the officers to continue in their current roles within various ministries and departments at a higher rank.",
+   "theme": "Routine",
+   "entities": [
+    "DoPT",
+    "Department of Defence",
+    "National Health Authority"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/bureaucracy/5-ias-officers-re-designated-as-director-debasweta-banik-4-others-get-director-posts/70221",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "RBI Approves Reappointment of B K Divakara as Executive Director of CSB Bank",
+   "summary": "The Reserve Bank of India has approved the reappointment of B K Divakara as Executive Director of CSB Bank for a three-year term starting March 15, 2027. The bank will subsequently seek formal approval from its shareholders within the required timeframe.",
+   "theme": "Finance",
+   "entities": [
+    "RBI",
+    "CSB Bank",
+    "Central Bank of India",
+    "Corporation Bank",
+    "SEBI"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/bank-news/rbi-approves-reappointment-of-b-k-divakara-as-executive-director-of-csb-bank/70222",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Dengue Surge and Metformin Discussion in Puducherry",
+   "summary": "Amid a rising surge of dengue cases in Puducherry, local medical experts are discussing the potential of repurposing metformin to reduce viral severity and inflammation. The Dr. Blue India Foundation has launched a community outreach initiative to offer free testing and medicines while emphasizing the need for professional medical guidance.",
+   "theme": "Safety",
+   "entities": [
+    "Puducherry",
+    "Dr. Blue India Foundation"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/health/dr-blue-india-foundation-announces-free-dengue-tests/70223",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "First-Time Personal Loan Applicants: Understanding the Online Application Process",
+   "summary": "This article provides a comprehensive guide for first-time applicants on how to navigate the online personal loan application process. It details the required documents, eligibility criteria, application steps, and common reasons for rejection to help borrowers make informed financial decisions.",
+   "theme": "Finance",
+   "entities": [
+    "Tata Capital"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/financial/first-time-personal-loan-applicants-understanding-the-online-application-process/70224",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Vedanta Aluminium Metal Opens ₹3,400 Crore Buyback",
+   "summary": "Vedanta Aluminium Metal Limited has submitted its Letter of Offer for a share buyback worth ₹3,400 crore. The tender offer is scheduled to open for eligible shareholders on January 1, 2027.",
+   "theme": "Finance",
+   "entities": [
+    "Vedanta Aluminium Metal",
+    "SEBI",
+    "BSE",
+    "NSE"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/corporate-news/vedanta-aluminium-metal-opens-3400-crore-buyback-from-january-1-2027/70225",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "Adani Wind’s 5 MW Turbine Enlisted in MNRE’s ALMM-Wind List",
+   "summary": "Adani New Industries Limited has announced that its 5 MW wind turbine generator has been officially enlisted in the Ministry of New and Renewable Energy's Approved List of Models and Manufacturers. This inclusion makes Adani Wind the only manufacturer with two products listed in the 5 MW-and-above category, bolstering the company's renewable energy deployment in India.",
+   "theme": "Energy",
+   "entities": [
+    "Adani New Industries Limited",
+    "Ministry of New and Renewable Energy",
+    "Mundra",
+    "Gujarat"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/power-sector-news/adani-wind-5-mw-turbine-enlisted-in-mnres-almm-wind-list/70226",
+   "added": "2026-12-31"
+  },
+  {
+   "title": "NTPC Green Energy Invites Bids for 6,310 MW BESS Tranche II",
+   "summary": "NTPC Green Energy Limited has invited international competitive bids for a massive 6,310 MW battery energy storage system engineering, procurement, and construction package across multiple locations in India. The turnkey project involves designing, installing, and maintaining grid-connected storage infrastructure to support renewable energy integration.",
+   "theme": "Energy",
+   "entities": [
+    "NTPC Green Energy Limited",
+    "NTPC Limited",
+    "Fatehgarh",
+    "Anantapur",
+    "Kurnool"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/ntpc-green-energy-invites-bids-for-6-310-mw-bess-tranche-ii/70227",
+   "added": "2026-12-31"
+  },
   {
    "title": "Indian Railways Approves Survey for Kakdwip-Gangasagar Rail Line with 4.5 km Hooghly Bridge",
    "summary": "Indian Railways has approved a final location survey for a new 34 km rail line connecting Kakdwip to Gangasagar in West Bengal. The project includes constructing a major 4.5 km bridge across the Hooghly River to improve pilgrimage and tourist access to Sagar Island.",
