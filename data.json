@@ -1,6 +1,337 @@
 {
- "brief": "Recent updates show major developments across India. India surpassed 300 gigawatts of non-fossil power capacity, and the Ministry of New and Renewable Energy enlisted Adani Wind's 5-megawatt turbine. In infrastructure, the first section of the Mumbai-Ahmedabad bullet train corridor was energized, Indian Railways approved new rail lines in Odisha and West Bengal, and the operational metro network expanded to 1,216 kilometers across 26 cities. In finance and corporate sectors, State Bank of India allotted 10,000 crore rupees in infrastructure bonds, Canara Bank raised 4,000 crore rupees through Tier II bonds, and GAIL handed over an interim dividend of 1,693.79 crore rupees to the Government of India. Meanwhile, several leadership changes took place, including Tarun Chhabra's appointment as BSNL Chairman and Managing Director, and various retirements and executive movements across major institutions.\n\nMy reading is that India is heading toward rapid infrastructure modernization, heavy clean energy expansion, and strengthened financial markets, driven by large public sector investments and strategic digital and transport capacity building.",
+ "brief": "Indian Railways achieved record coal loading growth of 22.5 percent in October 2026, alongside its highest-ever October freight loading of 145.07 million tonnes. Coal India reported an 8.6 percent increase in production and a 16.1 percent jump in offtake for December 2026. India officially surpassed 300 gigawatts of non-fossil power capacity, reaching 318.48 gigawatts by November to rank third globally in renewable energy. Adani Green Energy operationalized 3,055 megawatt-hours of battery storage and a 56.1 megawatt wind project in Gujarat, while NTPC Green Energy declared additional wind capacity commercial. The Reserve Bank of India issued revised loan recovery and agent guidelines effective January 2027, and Punjab National Bank alongside Indian Bank raised their lending rates. BEML in Bengaluru is manufacturing India's first domestically produced bullet train for the Mumbai-Ahmedabad corridor, where the Surat-to-Bilimora section was successfully energised. \n\nMy reading\n\nIndia is aggressively expanding its heavy industrial and logistical backbone while simultaneously pivoting toward a massive renewable energy transition. The sharp surge in rail freight and coal loading highlights an economy running at high energy demand, yet this is directly paired with rapid scaling in non-fossil generation, high-speed rail corridors, and battery storage infrastructure. Financial institutions are simultaneously tightening regulatory and lending frameworks, signaling a coordinated push by the state to modernize core logistics, secure long-term power supplies, and enforce stricter financial compliance across the board.",
  "items": [
+  {
+   "title": "Indian Railways Coal Loading Record Oct 2026: 22.5% Growth, 87 Extra Rakes Daily",
+   "summary": "Indian Railways achieved a record 22.5% growth in coal loading during October 2026, driven by higher daily dispatches to meet surging electricity demand. This performance highlights improved coordination with energy ministries to maintain stable fuel supplies at thermal power plants across the country.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "Indian Railways",
+    "Ministry of Coal",
+    "Ministry of Power",
+    "India"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/railway-news/indian-railways-coal-loading-record-oct-2026-22-5-growth-87-extra-rakes-daily/66963",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Indian Railways Surpasses Key Targets under Special Campaign 6",
+   "summary": "Indian Railways has successfully exceeded multiple objectives regarding cleanliness, waste management, and administrative efficiency during its ongoing Special Campaign 6. Additionally, the network hosted nationwide public outreach events to gather direct passenger feedback and improve overall service delivery.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Indian Railways",
+    "Railway Board",
+    "New Delhi",
+    "Chhatrapati Shivaji Maharaj Terminus"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/railway-news/indian-railways-surpasses-key-targets-under-special-campaign-6/67318",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Vande Bharat Sleeper Varanasi–New Delhi Service Launch",
+   "summary": "Indian Railways is introducing a new Vande Bharat Sleeper Express service between Varanasi and New Delhi, offering reduced travel times and modern passenger amenities. The train will be flagged off by the Uttar Pradesh Chief Minister and the Railway Minister.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Indian Railways",
+    "Varanasi",
+    "New Delhi",
+    "Uttar Pradesh"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/railway-news/vande-bharat-sleeper-varanasi-new-delhi-to-be-flagged-off-on-31-oct-2026-by-cm-yogi-railway-minister/67389",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Bharat’s First Bullet Train Takes Shape at BEML Bengaluru",
+   "summary": "India's first domestically manufactured bullet train is currently being produced at the BEML facility in Bengaluru. The high-speed train is designed for the Mumbai-Ahmedabad corridor with advanced passenger amenities and safety features.",
+   "theme": "Infrastructure",
+   "entities": [
+    "BEML",
+    "Bengaluru",
+    "Mumbai",
+    "Ahmedabad"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/railway-news/bharat-s-first-bullet-train-takes-shape-at-beml-bengaluru-for-mumbai-ahmedabad-corridor/67495",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Indian Railways Records Highest-Ever October Freight Loading at 145.07 Million Tonnes",
+   "summary": "Indian Railways achieved its highest-ever October freight loading of 145.07 million tonnes in 2026, driven by strong growth in food grains and domestic coal transportation. The network also reported increases in passenger traffic and cumulative freight volumes for the first seven months of the financial year.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Indian Railways",
+    "Press Information Bureau"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/railway-news/indian-railways-records-highest-ever-october-freight-loading-at-145-07-million-tonnes/67616",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "BEL Invites Retired Defence Officers as Advisor for Network & Cyber Security",
+   "summary": "Bharat Electronics Limited has invited applications from retired military professionals to serve as an advisor for its Network and Cyber Security strategic business unit. The selected candidate will provide business development intelligence, mentor technical teams, and liaise with the Indian Armed Forces.",
+   "theme": "Defence",
+   "entities": [
+    "Bharat Electronics Limited",
+    "Bengaluru",
+    "Ministry of Defence",
+    "Indian Army",
+    "Indian Air Force"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/jobs/bel-hiring-retired-defence-officers-as-advisor-for-network-cyber-security/70228",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "ONGC Explores Sale or Lease of 51 MW Hazira Gas Power Plant",
+   "summary": "Oil and Natural Gas Corporation Ltd has invited expressions of interest for the potential sale or lease of its 51 MW gas power plant in Surat, Gujarat. The company is evaluating various commercial arrangements as part of its efforts to optimise its asset base.",
+   "theme": "Energy",
+   "entities": [
+    "ONGC",
+    "Surat",
+    "Gujarat",
+    "Bharat Heavy Electricals Ltd"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/ongc-explores-sale-or-lease-of-51-mw-hazira-gas-power-plant/70229",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Indrani Krishnan Promoted as EIL's Executive Director (Technical)",
+   "summary": "Engineers India Limited has announced the promotion of Indrani Krishnan to the position of Executive Director (Technical). She brings over 35 years of professional experience, including more than three decades at the company, to her new role.",
+   "theme": "Energy",
+   "entities": [
+    "Engineers India Limited",
+    "HPCL",
+    "BPCL",
+    "Bechtel India"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/who-is-indrani-krishnan-eil-executive-director-technical/70231",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "RBI Issues Revised Loan Recovery and Agent Guidelines Effective 2027",
+   "summary": "The Reserve Bank of India has issued revised guidelines restricting how banks and recovery agents can contact defaulting borrowers. The rules, taking effect on January 1, 2027, establish strict boundaries on visit timings, communication methods, and device-locking practices.",
+   "theme": "Finance",
+   "entities": [
+    "RBI",
+    "New Delhi"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/loan-recovery-calls-new-rbi-rules-from-1-january-2027/70238",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Five Senior Executives Retire from IndianOil",
+   "summary": "Indian Oil Corporation Limited has informed stock exchanges that five senior management executives retired on December 31, 2026. The departing personnel held key roles spanning supplies, retail transformation, refinery operations, and joint venture leadership.",
+   "theme": "Energy",
+   "entities": [
+    "IndianOil",
+    "Mumbai",
+    "Bongaigaon Refinery",
+    "IndianOil Petronas"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/indianoil-5-senior-executives-retire-on-dec-31-2026/70267",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "BPCL Names R Ganesh Chief General Manager (CMRO)",
+   "summary": "Bharat Petroleum Corporation Limited has appointed R Ganesh as the new Chief General Manager of its Central Maintenance & Reliability Organisation. He succeeds retiring senior management members following their superannuation at the end of December 2026.",
+   "theme": "Energy",
+   "entities": [
+    "BPCL",
+    "Mumbai Refinery",
+    "BSE",
+    "NSE"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/new-faces-in-psus/bpcl-names-r-ganesh-chief-general-manager-cmro/70268",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "HUDCO 9M FY27: Disbursements Up 31%, Sanctions Down 7%",
+   "summary": "Housing and Urban Development Corporation reported a 31.2% increase in loan disbursements to ₹54,227.90 crore for the first nine months of FY27. Conversely, loan sanctions for the same period declined by 6.8% to ₹1,29,643.30 crore.",
+   "theme": "Finance",
+   "entities": [
+    "HUDCO",
+    "New Delhi"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/hudco-9m-fy27-disbursements-up-31-sanctions-down-7/70269",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "PNB Raises MCLR by 0.20% Effective January 2027",
+   "summary": "Punjab National Bank has increased its Marginal Cost of Funds Based Lending Rate and Base Rate by 20 basis points, raising the benchmark one-year rate to 9.20%. The adjustment increases borrowing costs for MCLR and Base Rate customers, while repo-linked loans remain unaffected.",
+   "theme": "Finance",
+   "entities": [
+    "Punjab National Bank",
+    "Bank of Maharashtra",
+    "Canara Bank",
+    "Bank of Baroda",
+    "State Bank of India"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/pnb-mclr-hike-jan-2027-1-year-rate-9-20-base-rate-9-70/70270",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "RailTel Wins ₹27.02 Crore Department of Posts Order",
+   "summary": "RailTel Corporation of India has received a Letter of Acceptance from the Department of Posts to provide map location services. The contract, valued at approximately ₹27.02 crore, is scheduled for execution by January 2028.",
+   "theme": "Digital",
+   "entities": [
+    "RailTel",
+    "Department of Posts",
+    "New Delhi"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/psu-news/railtel-wins-2702-crore-department-of-posts-order/70271",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Indian Bank Raises MCLR and TBLR From January 3, 2027",
+   "summary": "Indian Bank has announced increases to its Marginal Cost of Funds based Lending Rate and Treasury Bill Linked Lending Rate starting January 3, 2027. Borrowers linked to these rates will experience higher EMIs or extended loan tenures depending on their specific loan terms and reset dates.",
+   "theme": "Finance",
+   "entities": [
+    "Indian Bank",
+    "RBI",
+    "Chennai"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/indian-bank-raises-mclr-and-tblr-from-january-3-2027/70272",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Coal India December Output Up 8.6%, Offtake Jumps 16.1%",
+   "summary": "Coal India Limited reported an 8.6% increase in coal production and a 16.1% jump in offtake for December 2026. Despite this growth, meeting the company's full-year production target remains a steep challenge for the final quarter.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "Coal India",
+    "Kolkata"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/coal-india-december-output-up-8-6-offtake-jumps-16-1/70273",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "NTPC Appoints Virendra Malik as Chief Financial Officer",
+   "summary": "State-run power major NTPC has appointed Virendra Malik as its new Chief Financial Officer, effective January 1, 2027. He succeeds Jaikumar Srinivasan, who superannuated at the end of December 2026.",
+   "theme": "Energy",
+   "entities": [
+    "NTPC",
+    "Hindustan Urvarak & Rasayan Limited",
+    "ESCP Business School"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/new-faces-in-psus/ntpc-appoints-virendra-malik-as-chief-financial-officer/70274",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Mahindra Auto Records Highest-Ever Calendar Year Sales in December 2026",
+   "summary": "Mahindra & Mahindra achieved its highest-ever calendar year sales in December 2026, driven by strong growth in utility and commercial vehicles. The company also announced plans to unveil its flagship electric SUV, the BEACON, in January 2027.",
+   "theme": "Routine",
+   "entities": [
+    "Mahindra & Mahindra",
+    "Mumbai"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/auto-news/mahindra-december-2026-sales-62612-suvs-110940-total-vehicles/70275",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "BEL CFO Damodar Bhattad Retires; Kasana Gets Additional Charge",
+   "summary": "Bharat Electronics Limited announced the retirement of its Director of Finance and CFO, Damodar Bhattad. The Ministry of Defence subsequently assigned the additional charge of the role to Kamesh Kasana.",
+   "theme": "Defence",
+   "entities": [
+    "BEL",
+    "Ministry of Defence"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/bel-cfo-damodar-bhattad-retires-kasana-gets-additional-charge/70276",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Eicher Motors Posts 46% Growth in December Motorcycle Sales",
+   "summary": "Eicher Motors Limited reported a significant 46% increase in total motorcycle sales for December 2026 compared to the same month the previous year. The growth was driven by strong performances across both domestic and international segments.",
+   "theme": "Routine",
+   "entities": [
+    "Eicher Motors",
+    "New Delhi",
+    "Gurugram",
+    "SIAM"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/auto-news/eicher-motors-posts-46-growth-in-december-motorcycle-sales/70277",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Anup Kumar Saha Takes Over as MD & CEO of Kotak Mahindra Bank",
+   "summary": "Anup Kumar Saha has assumed the role of Managing Director and CEO of Kotak Mahindra Bank starting January 1, 2027. He succeeds Ashok Vaswani, whose term ended on December 31, 2026.",
+   "theme": "Finance",
+   "entities": [
+    "Kotak Mahindra Bank",
+    "Mumbai",
+    "SEBI"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/bank-news/anup-kumar-saha-takes-over-as-md-ceo-of-kotak-mahindra-bank/70278",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "MECL Bids Farewell to Survey and Map Officer Dinesh Chandra Dhaulakhandi",
+   "summary": "Mineral Exploration and Consultancy Limited recently hosted a farewell event for retiring Survey and Map Officer Shri Dinesh Chandra Dhaulakhandi. Company leadership and colleagues gathered to honor his 36 years of dedicated service.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "MECL",
+    "Nagpur"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/mecl-farewell-to-dinesh-chandra-dhaulakhandi-after-36-years-of-service/70279",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "EIL Organises RPO Heads Meet 2026 at EI Bhawan, New Delhi",
+   "summary": "Engineers India Limited hosted its RPO Heads Meet 2026 in New Delhi to discuss strategic alignment, operational excellence, and technological adoption. The event facilitated collaboration among regional heads and senior leadership to prepare for upcoming mega projects.",
+   "theme": "Routine",
+   "entities": [
+    "Engineers India Limited",
+    "New Delhi",
+    "EI Bhawan"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/eil-organises-rpo-heads-meet-2026-at-ei-bhawan-new-delhi/70280",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "Adani Green Energy Operationalises 3,055 MWh BESS and 56.1 MW Wind Project",
+   "summary": "Adani Green Energy Limited has commercially operationalised 3,055 MWh of battery energy storage and a 56.1 MW wind project in Gujarat. This expansion increases the company's total operational renewable generation and storage capacities.",
+   "theme": "Energy",
+   "entities": [
+    "Adani Green Energy Limited",
+    "Khavda",
+    "Gujarat",
+    "Mundra"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/power-sector-news/adani-green-energy-operationalises-3-055-mwh-bess-and-56-1-mw-wind-project/70281",
+   "added": "2027-01-01"
+  },
+  {
+   "title": "REC Limited Announces Retirement of Executive Director S. Jayanthi",
+   "summary": "Smt. S. Jayanthi has ceased to serve as Executive Director of REC Limited due to superannuation. The senior management change is effective from January 1, 2027.",
+   "theme": "Routine",
+   "entities": [
+    "REC Limited",
+    "New Delhi"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/rec-ed-s-jayanthi-superannuates-senior-management-change/70282",
+   "added": "2027-01-01"
+  },
   {
    "title": "BVFCL CMD Inaugurates Solar Power Supply System at Namrup Administrative Building",
    "summary": "Brahmaputra Valley Fertilizer Corporation Limited inaugurated a new solar power supply system at its Namrup administrative building to promote renewable energy. The installation aims to reduce reliance on conventional electricity and provide a reliable backup power source.",
