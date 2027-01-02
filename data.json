@@ -1,6 +1,348 @@
 {
- "brief": "Indian Railways achieved record coal loading growth of 22.5 percent in October 2026, alongside its highest-ever October freight loading of 145.07 million tonnes. Coal India reported an 8.6 percent increase in production and a 16.1 percent jump in offtake for December 2026. India officially surpassed 300 gigawatts of non-fossil power capacity, reaching 318.48 gigawatts by November to rank third globally in renewable energy. Adani Green Energy operationalized 3,055 megawatt-hours of battery storage and a 56.1 megawatt wind project in Gujarat, while NTPC Green Energy declared additional wind capacity commercial. The Reserve Bank of India issued revised loan recovery and agent guidelines effective January 2027, and Punjab National Bank alongside Indian Bank raised their lending rates. BEML in Bengaluru is manufacturing India's first domestically produced bullet train for the Mumbai-Ahmedabad corridor, where the Surat-to-Bilimora section was successfully energised. \n\nMy reading\n\nIndia is aggressively expanding its heavy industrial and logistical backbone while simultaneously pivoting toward a massive renewable energy transition. The sharp surge in rail freight and coal loading highlights an economy running at high energy demand, yet this is directly paired with rapid scaling in non-fossil generation, high-speed rail corridors, and battery storage infrastructure. Financial institutions are simultaneously tightening regulatory and lending frameworks, signaling a coordinated push by the state to modernize core logistics, secure long-term power supplies, and enforce stricter financial compliance across the board.",
+ "brief": "Recent news shows major developments across Indian public sector undertakings and financial institutions. Coal India reported strong e-auction allocations and formed a renewable energy subsidiary in Uttar Pradesh, while NMDC and South Eastern Coalfields posted significant jumps in iron ore and coal performance. In infrastructure and transport, IRCON International secured a metro contract, RVNL won a railway workshop project, and Indian Railways achieved record freight and coal loading alongside expanding high-speed and sleeper train services. Financially, major banks like Canara Bank and Bank of India reported double-digit global business growth, while the Reserve Bank of India updated banknotes, revised loan recovery rules, and restricted small transaction SMS alerts. Additionally, green energy initiatives advanced with Adani Green operationalising large storage and wind assets, and NTPC Green Energy pursuing massive battery storage bids.\n\nMy reading:\n\nThese updates suggest that India is aggressively accelerating heavy industrial output and traditional energy supplies to meet immediate economic demands, while simultaneously channeling capital into renewable infrastructure, high-speed transit networks, and digital financial systems. The concurrent push in both fossil fuels and large-scale green energy reflects a dual-track strategy to secure short-term growth and long-term sustainability.",
  "items": [
+  {
+   "title": "Coal India E-Auction December 2026: 89% Coal Allocation, 119% Premium",
+   "summary": "Coal India Limited provisionally reported an 89% coal allocation rate through its December 2026 e-auction, achieving an average premium of 119% over the notified price. Several subsidiary companies secured high allocation rates and substantial price premiums during the month.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "Coal India Limited",
+    "Central Coalfields Limited",
+    "Mahanadi Coalfields Limited",
+    "Northern Coalfields Limited",
+    "Western Coalfields Limited"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/psu-news/coal-india-e-auction-december-2026-89-coal-allocation-119-premium/70284",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Coal India Incorporates CILUP Akshay Urja Limited to Develop Renewable Energy Projects in Uttar Pradesh",
+   "summary": "Coal India Limited has formed a new subsidiary named CILUP Akshay Urja Limited in partnership with Uttar Pradesh Rajya Vidyut Utpadan Nigam Limited. The joint venture aims to develop various renewable energy projects, including solar and pumped storage, in Uttar Pradesh.",
+   "theme": "Energy",
+   "entities": [
+    "Coal India",
+    "CILUP Akshay Urja Limited",
+    "Uttar Pradesh Rajya Vidyut Utpadan Nigam Limited",
+    "Uttar Pradesh",
+    "DIPAM"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/coal-india-forms-cilup-akshay-urja-limited-for-renewable-energy-projects-in-up/70285",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "JSW Energy Scheme with GE Power India Effective",
+   "summary": "The Scheme of Arrangement between GE Power India and JSW Energy has officially become effective as of 1 January 2027. Eligible shareholders will receive new equity shares of JSW Energy based on a fixed share entitlement ratio by the 15 January record date.",
+   "theme": "Energy",
+   "entities": [
+    "JSW Energy",
+    "GE Power India",
+    "National Stock Exchange of India",
+    "BSE"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/power-sector-news/jsw-energy-scheme-with-ge-power-india-effective-from-1-january-2027/70289",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Canara Bank Global Business Grows 16.33% to ₹31.56 Lakh Crore in Q3 FY27",
+   "summary": "Canara Bank reported a 16.33% year-on-year increase in its global business, reaching ₹31.56 lakh crore for the third quarter of FY27. The growth was driven by strong performances across its deposits, advances, and RAM portfolios.",
+   "theme": "Finance",
+   "entities": [
+    "Canara Bank",
+    "Mumbai"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/canara-bank-q3-fy27-global-business-grows-16-33-to-31-56-lakh-crore/70291",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "IRCON International secures Ahmedabad Metro contract",
+   "summary": "IRCON International, in a joint venture with Patel Infra Engineering, has secured a ₹919.63 crore contract for the Ahmedabad Metro Rail Project. IRCON holds a 51% stake in the partnership, translating to an approximate share of ₹469 crore for constructing an elevated viaduct and seven stations.",
+   "theme": "Infrastructure",
+   "entities": [
+    "IRCON International",
+    "Patel Infra Engineering",
+    "Gujarat Metro Rail Corporation",
+    "Ahmedabad Metro"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/psu-news/ircon-international-secures-469-crore-ahmedabad-metro-project-in-jv-with-patel-infra/70292",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "NMDC Iron Ore Production Jumps 19.5% to 44.07 Million Tonnes in April–December FY27",
+   "summary": "NMDC Limited reported a 19.5% year-on-year increase in cumulative iron ore production, reaching 44.07 million tonnes for the first nine months of FY2026-27. Despite the higher output, cumulative sales remained relatively stable at 34.92 million tonnes compared to the previous year.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "NMDC Limited",
+    "New Delhi",
+    "Chhattisgarh",
+    "Karnataka"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/nmdc-iron-ore-production-rises-19-5-to-4407-mt-in-april-december-fy27/70293",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "SECL Creates New Monthly Records in December with 39.86 Million Cubic Metres of Overburden Removal and 17.71 MT Coal Offtake",
+   "summary": "South Eastern Coalfields Limited achieved its highest-ever monthly performance in December 2026 for both overburden removal and coal offtake. The record-breaking results reflect strong year-on-year growth driven by improved team coordination and efficient resource utilization.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "SECL",
+    "Coal India"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/secl-records-all-time-high-overburden-removal-and-coal-offtake-in-december-2026/70294",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "BPCL Promotes 9 Officers to Executive Director in 2027",
+   "summary": "Bharat Petroleum Corporation Limited has promoted nine employees to the rank of Executive Director across various divisions, effective January 1, 2027. The state-run company disclosed these leadership appointments in a regulatory filing with stock exchanges.",
+   "theme": "Energy",
+   "entities": [
+    "BPCL",
+    "Bina Refinery",
+    "Kochi Refinery",
+    "SEBI",
+    "Corporate R&D Centre"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/bpcl-promotes-9-officers-to-executive-director-in-2027/70295",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "CONCOR Receives GST Demand and Penalty Order",
+   "summary": "Container Corporation of India has received a GST demand and penalty order from tax authorities in Chennai. The company plans to challenge the order before the appropriate appellate authority.",
+   "theme": "Finance",
+   "entities": [
+    "CONCOR",
+    "Chennai North Commissionerate"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/concor-gets-194-crore-gst-demand-19-88-lakh-penalty-plans-appeal/70296",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "RVNL Wins ₹614 Crore Central Railway Wagon Repair Workshop Project",
+   "summary": "Rail Vikas Nigam Limited has received a Letter of Acceptance from Central Railway for a wagon repair workshop project in Maharashtra. The turnkey contract, valued at approximately ₹614.05 crore, will be executed over a period of 60 months.",
+   "theme": "Infrastructure",
+   "entities": [
+    "RVNL",
+    "Central Railway",
+    "Badnera"
+   ],
+   "stage": "awarded",
+   "url": "https://www.psuconnect.in/psu-news/rvnl-wins-614-crore-central-railway-wagon-repair-workshop-project/70297",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Bank of India Global Business Grows 18.48% to ₹19.28 Lakh Crore in Q3 FY27",
+   "summary": "Bank of India announced an 18.48% year-on-year growth in its global business, reaching ₹19,28,464 crore for the third quarter of fiscal year 2027. This growth was supported by strong increases in both global deposits and gross advances, according to the bank's provisional update.",
+   "theme": "Finance",
+   "entities": [
+    "Bank of India",
+    "Mumbai"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/bank-of-india-q3-fy27-global-business-rises-18-48-to-19-28-lakh-crore/70298",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Shri Anil Kumar Jadli Assigned Additional Charge of Director (Finance) at NTPC",
+   "summary": "Shri Anil Kumar Jadli, Director (HR) of NTPC Limited, has been assigned the additional charge of Director (Finance) for a three-month period starting January 1, 2027. This leadership update follows an order from the Ministry of Power and has been duly communicated to the stock exchanges.",
+   "theme": "Energy",
+   "entities": [
+    "NTPC Limited",
+    "Ministry of Power",
+    "BSE Limited",
+    "National Stock Exchange of India Limited"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/psu-news/ntpc-shri-anil-kumar-jadli-assigned-additional-charge-of-director-finance/70299",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "NLC India Commissions 1 MW Floating Solar Plant at Neyveli",
+   "summary": "NLC India Limited has commissioned a 1 MW floating solar power plant at its water treatment reservoir in Neyveli, Tamil Nadu. The project is expected to generate clean electricity while helping to reduce water evaporation from the reservoir.",
+   "theme": "Energy",
+   "entities": [
+    "NLC India",
+    "Neyveli",
+    "Tamil Nadu",
+    "NLC India Renewables Limited"
+   ],
+   "stage": "commissioned",
+   "url": "https://www.psuconnect.in/psu-news/nlc-india-commissions-1-mw-floating-solar-plant-at-neyveli/70300",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Keshav Chandra Assigned Additional Charge as Parliamentary Affairs Secretary",
+   "summary": "The Government of India has approved Keshav Chandra IAS to temporarily hold the additional charge of Secretary for the Ministry of Parliamentary Affairs from January 2 to January 10, 2027. This arrangement ensures administrative continuity while the regular secretary is on leave, alongside his ongoing role in the Ministry of Mines.",
+   "theme": "Routine",
+   "entities": [
+    "Ministry of Parliamentary Affairs",
+    "Ministry of Mines",
+    "Appointments Committee of the Cabinet"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/bureaucracy/keshav-chandra-ias-gets-additional-charge-as-parliamentary-affairs-secretary/70301",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Indian Banks Stop SMS Alerts for Transactions Up to ₹500 Following RBI Guidelines",
+   "summary": "Following directives from the Reserve Bank of India, several Indian banks are discontinuing SMS alerts for electronic transactions of ₹500 or less. Customers must now rely on emails and app notifications to monitor small payments and ensure they report unauthorized transactions within the mandated five-day window.",
+   "theme": "Finance",
+   "entities": [
+    "Reserve Bank of India",
+    "HDFC Bank",
+    "Canara Bank",
+    "ICICI Bank",
+    "Axis Bank"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/bank-sms-alert-rule-2027-bank-wise-list-dates-what-to-do/70302",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "AAI Posts ₹6,522 Cr FY26 PAT, Eyes Routes Asia 2027",
+   "summary": "The Airports Authority of India reported strong financial performance for FY 2025-26 alongside significant infrastructure milestones across the country. The organization highlighted ongoing regional connectivity initiatives, terminal inaugurations, and preparations to host Routes Asia 2027 in New Delhi.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Airports Authority of India",
+    "New Delhi",
+    "Jodhpur Airport",
+    "Leh Airport",
+    "Silchar Greenfield Airport"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/financial/aai-posts-rs-6522-cr-fy26-pat-eyes-routes-asia-2027/70303",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "MNRE Secretary Launches IREDA GIFT City Subsidiary Website and Digital Initiatives",
+   "summary": "The Secretary of the Ministry of New and Renewable Energy launched the official website for IREDA's GIFT City subsidiary alongside three other digital tools. These initiatives, including an AI-powered chatbot and daily alerts, aim to enhance operational efficiency within the organization.",
+   "theme": "Energy",
+   "entities": [
+    "MNRE",
+    "IREDA",
+    "GIFT City",
+    "IGGEFIL",
+    "New Delhi"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/secretary-mnre-launches-official-website-of-iredas-gift-city-subsidiary/70304",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Bank of Baroda Appoints Sujaya U Shetty as CGM",
+   "summary": "Bank of Baroda has announced the appointment of Sujaya U Shetty as its new Chief General Manager for Subsidiaries and Joint Ventures. She succeeds Sanjeev Dobhal, who retired from the position at the end of December 2026.",
+   "theme": "Finance",
+   "entities": [
+    "Bank of Baroda",
+    "BSE Limited",
+    "National Stock Exchange of India"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/bank-of-baroda-appoints-sujaya-u-shetty-as-cgm-subsidiaries-and-jvs/70305",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "SBI Faces ₹438.68 Crore GST Demand Across Five States",
+   "summary": "State Bank of India has received five GST orders across different states totaling ₹438.68 crore, primarily regarding alleged excess input tax credit. The bank stated it plans to contest these orders through appeals and expects no material impact on its operations.",
+   "theme": "Finance",
+   "entities": [
+    "State Bank of India"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/sbi-gets-rs438-68-crore-gst-demand-in-five-orders/70306",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "MOIL’s Tirodi Mine Wins Honours at Mines Safety Week 2026",
+   "summary": "MOIL Limited's Tirodi Mine received multiple awards at the 4th Annual Metalliferous Mines Safety Week Celebration 2026. The recognition highlights the company's commitment to operational excellence, risk management, and workplace safety.",
+   "theme": "Safety",
+   "entities": [
+    "MOIL",
+    "Tirodi Mine",
+    "Balaghat Mine",
+    "Balaghat",
+    "Nagpur"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/award/moil-tirodi-mine-wins-honours-at-mines-safety-week-2026/70307",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "GAIL Sets Execution Focus for 2027 at New Year Event",
+   "summary": "GAIL (India) Limited leadership addressed employees to outline strategic priorities and execution discipline for 2027. The company also reaffirmed its commitment to accelerated net-zero emissions targets.",
+   "theme": "Energy",
+   "entities": [
+    "GAIL",
+    "New Delhi"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/gail-sets-execution-focus-for-2027-at-new-year-event/70308",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "IndianOil Chairman Meets West Bengal Chief Minister",
+   "summary": "The IndianOil Chairman met with the West Bengal Chief Minister to discuss mutual interests ahead of India Energy Week 2027. No new investments or projects were announced during the courtesy visit.",
+   "theme": "Energy",
+   "entities": [
+    "IndianOil",
+    "West Bengal",
+    "Kolkata",
+    "Haldia Refinery",
+    "New Town Convention Centre"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/psu-news/indianoil-chairman-meets-bengal-cm-ahead-of-iew-2027/70309",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "YES Bank EGM for SMBC Merger and Share Infusion",
+   "summary": "YES Bank has called an Extraordinary General Meeting for shareholders to vote on a major transaction involving Japan's SMBC. The proposed deal includes merging SMBC's India branches and a massive fresh cash infusion to make SMBC the parent promoter.",
+   "theme": "Finance",
+   "entities": [
+    "YES Bank",
+    "SMBC",
+    "Mumbai",
+    "GIFT City",
+    "RBI"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/yes-bank-egm-on-jan-23-smbc-merger-and-53180-cr-infusion/70310",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "RBI to Issue ₹10 and ₹20 Notes With Stronger Security Features",
+   "summary": "The Reserve Bank of India is issuing updated ₹10 and ₹20 banknotes featuring enhanced security elements and thicker paper for greater durability. Existing currency notes will remain fully valid and legal tender without requiring any exchange.",
+   "theme": "Finance",
+   "entities": [
+    "RBI",
+    "Mumbai"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/bank-news/rbi-will-issue-10-and-20-banknotes-with-a-clearer-watermark-three-colour-uv-fibres-and-thicker-paper-old-notes-remain-legal-tender/70311",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Shri Atish Chandra Sarkar Assumes Charge as Acting Executive Director of VISL",
+   "summary": "Shri Atish Chandra Sarkar has taken charge as the Acting Executive Director of the Visvesvaraya Iron & Steel Plant in Bhadravathi. He brings over three decades of experience within the Steel Authority of India Limited to lead the plant's turnaround efforts.",
+   "theme": "Coal and minerals",
+   "entities": [
+    "VISL",
+    "Bhadravathi",
+    "Steel Authority of India Limited",
+    "Rourkela Steel Plant",
+    "Jadavpur University"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/new-faces-in-psus/shri-atish-chandra-sarkar-assumes-charge-as-acting-executive-director-of-visl/70312",
+   "added": "2027-01-02"
+  },
   {
    "title": "Indian Railways Coal Loading Record Oct 2026: 22.5% Growth, 87 Extra Rakes Daily",
    "summary": "Indian Railways achieved a record 22.5% growth in coal loading during October 2026, driven by higher daily dispatches to meet surging electricity demand. This performance highlights improved coordination with energy ministries to maintain stable fuel supplies at thermal power plants across the country.",
@@ -2366,5 +2708,5 @@
    "added": "2026-12-30"
   }
  ],
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }
