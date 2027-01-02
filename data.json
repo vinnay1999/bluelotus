@@ -1,6 +1,221 @@
 {
- "brief": "Recent news shows major developments across Indian public sector undertakings and financial institutions. Coal India reported strong e-auction allocations and formed a renewable energy subsidiary in Uttar Pradesh, while NMDC and South Eastern Coalfields posted significant jumps in iron ore and coal performance. In infrastructure and transport, IRCON International secured a metro contract, RVNL won a railway workshop project, and Indian Railways achieved record freight and coal loading alongside expanding high-speed and sleeper train services. Financially, major banks like Canara Bank and Bank of India reported double-digit global business growth, while the Reserve Bank of India updated banknotes, revised loan recovery rules, and restricted small transaction SMS alerts. Additionally, green energy initiatives advanced with Adani Green operationalising large storage and wind assets, and NTPC Green Energy pursuing massive battery storage bids.\n\nMy reading:\n\nThese updates suggest that India is aggressively accelerating heavy industrial output and traditional energy supplies to meet immediate economic demands, while simultaneously channeling capital into renewable infrastructure, high-speed transit networks, and digital financial systems. The concurrent push in both fossil fuels and large-scale green energy reflects a dual-track strategy to secure short-term growth and long-term sustainability.",
+ "brief": "Major public sector undertakings and financial institutions report strong operational updates for early 2027, including major infrastructure expansions by Rail Vikas Nigam Limited, rising global business figures for banks like Canara and Bank of India, and record freight and cargo volumes handled by Adani Ports, Coal India, and Indian Railways. Meanwhile, MTNL prepares to shut down its 3G services in Delhi and Mumbai by March, and the Reserve Bank of India rolls out updated currency notes alongside new guidelines restricting bank recovery calls and SMS alerts for small transactions.\n\nmy reading\n\nIndia is accelerating capital-intensive infrastructure development while modernizing its core transportation, energy, and digital frameworks. At the same time, regulatory bodies are tightening compliance, consumer protections, and financial governance to support a more formalized, technology-driven economy.",
  "items": [
+  {
+   "title": "CGEWHO Highlights Housing Progress and Financial Growth",
+   "summary": "The Central Government Employees Welfare Housing Organization has completed numerous residential projects and increased its annual turnover. The organization is also expanding its participation in national housing missions and planning future developments across India.",
+   "theme": "Infrastructure",
+   "entities": [
+    "CGEWHO",
+    "Ministry of Housing and Urban Affairs",
+    "IIT Roorkee",
+    "Mohali",
+    "Greater Noida"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/interview/cgewho-touches-a-new-height-of-excellent-performance/15757",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Technology Fuels Indian Businesses: 61% See Tech as Key to Global Growth",
+   "summary": "India and Brazil are aiming to increase bilateral trade to over $20 billion by 2030 through an expanded trade agreement. Meanwhile, cross-border payment platforms like Payoneer are helping Indian small businesses overcome foreign exchange and compliance challenges to accelerate global expansion.",
+   "theme": "Finance",
+   "entities": [
+    "Payoneer India",
+    "India",
+    "Brazil",
+    "Mercosur"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/interview/61-percent-see-tech-as-key-to-global-growth-said-gaurav-shisodia/51058",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "How Think360.ai CEO Amit Das is Using Decision Intelligence to Boost Approval Rates",
+   "summary": "Think360.ai provides decision intelligence and AI analytics solutions to help financial institutions improve loan approval rates and streamline compliance. The company focuses on robust production governance and scalable architecture to manage risk in regulated sectors.",
+   "theme": "Digital",
+   "entities": [
+    "Think360.ai"
+   ],
+   "stage": "routine",
+   "url": "https://www.psuconnect.in/interview/how-think360ai-ceo-amit-das-is-using-decision-intelligence-to-boost-approval-rates-by-30-percent/56101",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "President Droupadi Murmu Receives Credentials from Envoys of Mozambique, Nicaragua, Suriname and Gabon",
+   "summary": "President Droupadi Murmu formally received diplomatic credentials from the new envoys of Mozambique, Nicaragua, Suriname, and Gabon at Rashtrapati Bhavan. This ceremony marks the official start of their assignments, aimed at strengthening bilateral relations and international partnerships with India.",
+   "theme": "Routine",
+   "entities": [
+    "Rashtrapati Bhavan",
+    "Mozambique",
+    "Nicaragua",
+    "Suriname",
+    "Gabon"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/president-of-india-news/president-droupadi-murmu-receives-credentials-from-envoys-of-mozambique/61601",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Addressing India's Deceased Organ Donation Shortage",
+   "summary": "India has reached a milestone in total organ transplants but continues to face a severe shortage of deceased donors due to cultural myths and systemic bottlenecks. Addressing this gap requires improved hospital infrastructure, professional training, and greater public awareness to build trust in the medical system.",
+   "theme": "Routine",
+   "entities": [
+    "India",
+    "NOTTO",
+    "TRANSTAN",
+    "United States",
+    "China"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/interview/bridging-the-divide-addressing-the-critical-shortage-of-deceased-organ-donation-in-india/63594",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Vice-President Lays Foundation Stone for ₹110 Crore Projects at Gauhati University",
+   "summary": "The Vice-President of India laid the foundation stone for infrastructure development projects worth ₹110 crore at Gauhati University. The initiatives include constructing a new multidisciplinary academic building, student hostels, and upgrading library and auditorium facilities.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Gauhati University",
+    "Assam"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/president-of-india-news/vice-president-lays-foundation-stone-for-110-crore-projects-at-gauhati-university/64459",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "PFC Leadership Welcomes 2027 with a Call for Renewed Commitment",
+   "summary": "Power Finance Corporation leadership addressed employees to welcome the year 2027 with a message focused on teamwork, excellence, and dedication. The organization reaffirmed its commitment to supporting India's power and infrastructure sectors through continued growth and responsible operations.",
+   "theme": "Energy",
+   "entities": [
+    "PFC"
+   ],
+   "stage": "routine",
+   "url": "https://www.psuconnect.in/psu-news/pfc-leadership-welcomes-new-year-2027-sets-focus-on-excellence-and-growth/70283",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Shri Pradeep Ahirkar Assumes Charge as Director (Projects) at NHSRCL",
+   "summary": "Shri Pradeep Ahirkar has taken over as Director (Projects) at the National High Speed Rail Corporation Limited. He brings extensive experience from his long association with the Mumbai–Ahmedabad Bullet Train Project.",
+   "theme": "Infrastructure",
+   "entities": [
+    "NHSRCL",
+    "National High Speed Rail Corporation Limited",
+    "New Delhi"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/new-faces-in-psus/shri-pradeep-ahirkar-assumes-charge-as-director-projects-at-nhsrcl/70313",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "MNRE Joint Secretary Shri Anupam Kumar Appointed to IREDA Board",
+   "summary": "Shri Anupam Kumar has been appointed as the Government Nominee Director on the Board of IREDA, effective January 1, 2027. He brings over two decades of administrative experience to support the organization's renewable energy goals.",
+   "theme": "Energy",
+   "entities": [
+    "MNRE",
+    "IREDA"
+   ],
+   "stage": "approved",
+   "url": "https://www.psuconnect.in/new-faces-in-psus/mnre-joint-secretary-shri-anupam-kumar-appointed-to-ireda-board/70314",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Larsen & Toubro Announces Early Retirement of Senior Vice President R. Ganesan",
+   "summary": "Mr R. Ganesan has taken early retirement from his position as Senior Vice President of L&T Construction. The company officially notified stock exchanges regarding this senior management change.",
+   "theme": "Routine",
+   "entities": [
+    "Larsen & Toubro",
+    "BSE",
+    "NSE"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/corporate-news/l-t-r-ganesan-svp-l-t-construction-retires-early/70315",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Cochin Shipyard Promotes Two Officers to Senior Management",
+   "summary": "Cochin Shipyard Limited has announced the promotion of two officials to the rank of General Manager at the E7 level. These appointments elevate the officers to Senior Management Personnel in accordance with SEBI regulations.",
+   "theme": "Defence",
+   "entities": [
+    "Cochin Shipyard",
+    "BSE",
+    "NSE"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/cochin-shipyard-promotes-two-officers-to-senior-management-e7-level/70316",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "MTNL to Surrender 3G Spectrum and Close Services in Delhi and Mumbai",
+   "summary": "Mahanagar Telephone Nigam Limited has announced plans to surrender its 3G spectrum and shut down related mobile services in Delhi and Mumbai. The closure is scheduled to take effect on March 31, 2027, with the company notifying regulatory authorities and stock exchanges.",
+   "theme": "Digital",
+   "entities": [
+    "MTNL",
+    "TRAI",
+    "BSE",
+    "NSE",
+    "Delhi"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/psu-news/mtnl-to-surrender-3g-spectrum-close-services-in-delhi-mumbai-from-march-2027/70317",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Adani Ports Cargo Volume Jumps 26% YoY in Dec 2026",
+   "summary": "Adani Ports and Special Economic Zone Limited reported a 26 percent year-over-year increase in port cargo volume for December 2026, reaching 53 million metric tonnes. The growth was driven primarily by strong performances across dry cargo, container, and liquid segments.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Adani Ports",
+    "BSE",
+    "NSE",
+    "Ahmedabad"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/corporate-news/adani-ports-cargo-volume-jumps-26-yoy-in-dec-2026-ytd-growth-18/70318",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "RBI Imposes ₹66 Lakh Penalty on Karnataka Bank for KYC and Compensation Non-Compliance",
+   "summary": "The Reserve Bank of India has penalized Karnataka Bank ₹66 lakh for failing to comply with regulations regarding employee compensation structures and customer KYC record updates. The bank has initiated corrective measures, stating the penalty will not impact its operational or financial activities.",
+   "theme": "Finance",
+   "entities": [
+    "Reserve Bank of India",
+    "Karnataka Bank",
+    "Central KYC Records Registry",
+    "National Stock Exchange",
+    "BSE"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/bank-news/rbi-imposes-66-lakh-penalty-on-karnataka-bank-for-kyc-and-compensation-related-non-compliance/70319",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "RVNL Vacancy 2026: 2 Posts of Addl. GM (Civil) / JGM (Civil) / Sr. DGM (Civil) on Deputation – Nagpur",
+   "summary": "Rail Vikas Nigam Limited has announced a job notification for two civil engineering positions in Nagpur on a deputation basis. Eligible candidates with relevant infrastructure project experience can apply through the specified channels within the given timeframe.",
+   "theme": "Infrastructure",
+   "entities": [
+    "Rail Vikas Nigam Limited",
+    "Nagpur"
+   ],
+   "stage": "announced",
+   "url": "https://www.psuconnect.in/jobs/rvnl-vacancy-notice-2-posts-of-additional-general-manager-civil/70320",
+   "added": "2027-01-02"
+  },
+  {
+   "title": "Top 10 PSU Dividends to Watch in 2027: Q2 Profit, Last February's Payout and What Comes Next",
+   "summary": "This article reviews the Q2 financial performance and previous year dividend payouts of ten major Indian public sector undertakings to watch ahead of upcoming results. It also provides general guidance on how investors should evaluate dividend yields, record dates, and tax implications.",
+   "theme": "Finance",
+   "entities": [
+    "BPCL",
+    "GAIL",
+    "NTPC",
+    "Coal India",
+    "ONGC"
+   ],
+   "stage": "other",
+   "url": "https://www.psuconnect.in/financial/top-10-psu-dividends-to-watch-in-jan-march-2027/70321",
+   "added": "2027-01-02"
+  },
   {
    "title": "Coal India E-Auction December 2026: 89% Coal Allocation, 119% Premium",
    "summary": "Coal India Limited provisionally reported an 89% coal allocation rate through its December 2026 e-auction, achieving an average premium of 119% over the notified price. Several subsidiary companies secured high allocation rates and substantial price premiums during the month.",
